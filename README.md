@@ -1,2 +1,85 @@
-# cybersecurity_portfolio
-Cybersecurity portfolio showcasing practical projects, application security, AI code protection, secure software development, and continuous professional learning.
+# Lukasz Aleksandrowicz | Cybersecurity Portfolio
+
+## About Me
+
+I am a cybersecurity student at Edinburgh College with a strong interest in application security, secure software development, automation and artificial intelligence.
+
+Alongside my studies, I develop practical technology projects, focusing on security, data protection, software reliability and the responsible use of AI.
+
+My goal is to build a professional career in cybersecurity while continuously developing my technical knowledge and practical skills.
+
+## Projects
+
+### Guardian — AI Code Protection
+
+An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
+
+Key areas:
+
+- Automated security and code quality checks
+- Vulnerability detection
+- Regression prevention
+- Secure CI/CD pipelines
+- Code integrity and approval mechanisms
+- Performance and resource efficiency
+- AI-generated code validation
+
+### OPS Hub — Business Automation Platform
+
+An e-commerce management and automation platform integrating AI agents, external services and business operations.
+
+Key areas:
+
+- Application and API security
+- Database security
+- Access control
+- Automated testing
+- Error monitoring
+- Secure system integrations
+- AI agent management
+
+### Learnnest — AI Learning Application
+
+An ongoing iOS educational application project combining artificial intelligence, personalised learning materials and educational integrations, including Moodle.
+
+## Technical Skills
+
+- Cybersecurity fundamentals
+- Network security
+- Python programming
+- Linux fundamentals
+- Git and GitHub
+- Secure software development
+- Automated testing
+- Vulnerability detection
+- CI/CD security
+- AI-assisted development
+
+## Education
+
+**Edinburgh College**
+
+NPA Cybersecurity — SCQF Level 6
+
+## Certifications and Achievements
+
+- Python Essentials — Cisco Networking Academy
+
+## Professional Interests
+
+- Application Security
+- DevSecOps
+- AI Security
+- Security Automation
+- Threat Detection
+- Secure Software Engineering
+
+## Portfolio Purpose
+
+This repository documents my practical experience, technical achievements and continuous professional development in cybersecurity.
+
+Project documentation and selected examples will be published without exposing confidential information, proprietary source code or sensitive system configurations.
+
+---
+
+*Continuously learning, building and improving.*
