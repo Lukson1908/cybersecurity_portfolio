@@ -78,6 +78,11 @@ NPA Cybersecurity — SCQF Level 6
 
 This repository documents my practical experience, technical achievements and continuous professional development in cybersecurity.
 
+## Contact
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/lukas-aleksandrowicz-a44388164).
+
+Open to entry-level cybersecurity opportunities, mentorship and professional networking.
 Project documentation and selected examples will be published without exposing confidential information, proprietary source code or sensitive system configurations.
 
 ---
