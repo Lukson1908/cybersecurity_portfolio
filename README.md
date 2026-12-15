@@ -44,6 +44,16 @@ Key areas:
 
 An ongoing iOS educational application project combining artificial intelligence, personalised learning materials and educational integrations, including Moodle.
 
+## Interface Design Previews
+
+### OPS Hub Command Center
+
+![OPS Hub dashboard design comparison — approved direction is the lower Variant 3](assets/ops-hub-dashboard-design.jpeg)
+
+*Design reference only: the lower Variant 3 is the selected direction. All displayed financial and operational figures are illustrative, not actual business results. The design is not a screenshot of the deployed interface; the production branding and implementation may differ.*
+
+[Explore the OPS Hub Command Center showcase](https://github.com/Lukson1908/ops-hub-showcase)
+
 ## Technical Skills
 
 - Cybersecurity fundamentals
