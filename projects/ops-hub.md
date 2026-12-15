@@ -6,6 +6,8 @@ OPS Hub (Our Practical Solutions) is an independent business automation project 
 
 The platform is designed to centralise business operations while prioritising security, reliability, data protection and operational efficiency.
 
+[Explore OPS Hub — Project Case Study](projects/ops-hub.md)
+
 ## Key Cybersecurity Areas
 
 - Application and API security
