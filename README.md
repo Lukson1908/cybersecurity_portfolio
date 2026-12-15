@@ -63,7 +63,7 @@ NPA Cybersecurity — SCQF Level 6
 
 ## Certifications and Achievements
 
-- Python Essentials — Cisco Networking Academy
+- **Python Essentials 1 — Cisco Networking Academy** | [Verify Credential on Credly](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url)
 
 ## Professional Interests
 
