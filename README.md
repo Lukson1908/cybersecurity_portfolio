@@ -14,7 +14,7 @@ My goal is to build a professional career in cybersecurity while continuously de
 
 An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
 
-[Explore Guardian — Project Case Study](projects/guardian.md)
+[Explore Guardian — Project Case Study](projects/code_guardian.md)
 
 Key areas:
 
