@@ -14,7 +14,7 @@ My goal is to build a professional career in cybersecurity while continuously de
 
 An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
 
-[Explore Guardian — Project Case Study](projects/code_guardian.md)
+[Explore Guardian — Project Case Study](projects/code_guardian.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
 
 Key areas:
 
@@ -40,9 +40,11 @@ Key areas:
 - Secure system integrations
 - AI agent management
 
-### Learnnest — AI Learning Application
+### Lernest — AI Learning Application
 
 An ongoing iOS educational application project combining artificial intelligence, personalised learning materials and educational integrations, including Moodle.
+
+[Explore the Lernest public showcase](https://github.com/Lukson1908/Learnest)
 
 ## Interface Design Previews
 
@@ -78,6 +80,14 @@ NPA Cybersecurity — SCQF Level 6
 - **Python Essentials 1 — Cisco Networking Academy** | [Verify Credential on Credly](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url)
 - **Networking Essentials — Edinburgh College** | College assessment successfully passed.
 - **Linux Fundamentals — Edinburgh College** | College assessment successfully passed.
+
+## Current Learning Roadmap
+
+- PowerShell scripting and automation: planned practical development in system administration, network diagnostics, security auditing and API/CLI automation.
+- Cyber Essentials Assessor pathway: exploring trainee opportunities and developing relevant knowledge.
+- Practical cybersecurity lab: planned hands-on exercises and documented learning outcomes.
+
+These are development objectives, not completed qualifications.
 
 ## Professional Interests
 
