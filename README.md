@@ -46,6 +46,34 @@ An ongoing iOS educational application project combining artificial intelligence
 
 [Explore the Lernest public showcase](https://github.com/Lukson1908/Learnest)
 
+## Verified Engineering Evidence
+
+**Evidence reviewed: 18 December 2026.** Selected, sanitised outcomes cross-checked against private GitHub engineering records and Vercel deployment metadata.
+
+| Date (UTC) | Project | Documented evidence | Verification scope |
+| --- | --- | --- | --- |
+| 12 December 2026 | Guardian | 678/678 targeted automated tests passed; 68/68 selected mutation tests detected the introduced faults. | Historical local test report; full validation not established. |
+| 13–14 December 2026 | OPS Hub | 5,383 automated tests passed, 5 skipped; corrective change merged. | Historical local regression report and GitHub merge record. |
+| 17 December 2026 | OPS Hub | Security findings addressed; corrective update checked and merged. | Local audit and GitHub merge record; no general security guarantee. |
+| 17 December 2026 | Guardian | 797/797 targeted automated tests passed; separate AI-assisted review recorded a passing result for a defined subset. | Local test report and scoped review; overall acceptance pending. |
+| 18 December 2026 | Guardian | A further engineering assurance milestone merged into the source repository. | GitHub merge confirmed; full enforcement and final acceptance not established. |
+
+### Production deployment evidence
+
+Vercel records for OPS Hub confirm that the corresponding integrated revisions reached **READY** in the production environment. The dates below are deployment creation dates (UTC), not the time at which runtime verification was completed.
+
+| Deployment date | Associated milestone | Vercel status |
+| --- | --- | --- |
+| 14 December 2026 | OPS Hub corrective release | Production — READY |
+| 17 December 2026 | OPS Hub maintenance and remediation release | Production — READY |
+| 18 December 2026 | OPS Hub release including a Guardian engineering milestone | Production — READY |
+
+READY confirms a successful deployment state, not successful end-to-end testing, active enforcement of every control or proof of an absence of vulnerabilities. Test counts above describe separate historical runs and must not be added together or treated as current coverage.
+
+**Evidence transparency:** The underlying reports and deployment records are retained privately. These public summaries were cross-checked against those records but are not independently reproducible public test artefacts or third-party certifications. AI-assisted reviews are separate from the implementation work where documented; they are not external professional audits. My role is original concept and architecture, defining requirements, directing development, reviewing evidence and controlling approvals; code implementation and technical verification are AI-assisted.
+
+[Public OPS Hub store](https://opshubshop.co.uk) · [Guardian showcase](https://github.com/Lukson1908/guardian-showcase) · [Security activity and progress log](ROADMAP.md#6-security-activity-and-progress-log)
+
 ## Interface Design Previews
 
 ### OPS Hub Command Center
