@@ -14,7 +14,7 @@ My goal is to build a professional career in cybersecurity while continuously de
 
 An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
 
-[Explore Guardian — Project Case Study](projects/code_guardian.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
+[Explore Guardian — Project Case Study](projects/code_guardian.md) · [Experimental benchmark series](projects/guardian-benchmarks.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
 
 Key areas:
 
@@ -57,6 +57,10 @@ An ongoing iOS educational application project combining artificial intelligence
 | 17 December 2026 | OPS Hub | Security findings addressed; corrective update checked and merged. | Local audit and GitHub merge record; no general security guarantee. |
 | 17 December 2026 | Guardian | 797/797 targeted automated tests passed; separate AI-assisted review recorded a passing result for a defined subset. | Local test report and scoped review; overall acceptance pending. |
 | 18 December 2026 | Guardian | A further engineering assurance milestone merged into the source repository. | GitHub merge confirmed; full enforcement and final acceptance not established. |
+
+### Guardian — Experimental benchmark evidence
+
+**18 December 2026 · Experiment 01 (CONDITIONAL GO):** In a controlled synthetic TypeScript comparison, the existing checks identified 5 of 24 seeded defects and the combined checks with Guardian identified 15 of 24. Guardian added seven blocking-severity findings and three advisory findings. No clean controls were flagged (0/6). This is one internal experiment, not a general effectiveness or production-readiness claim. [Read the experimental methodology, results and limitations](projects/guardian-benchmarks.md).
 
 ### Production deployment evidence
 

@@ -58,6 +58,10 @@ Guardian represents my ability to transform original ideas into practical techni
 - Establish repeatable security validation processes.
 - Balance security, performance and operational efficiency.
 
+## Experimental Benchmarks
+
+[Experiment 01 — Comparative code-review benchmark (18 December 2026)](guardian-benchmarks.md#experiment-01--comparative-code-review-benchmark) documents a controlled synthetic TypeScript test, its recorded results, limitations and next steps. Guardian remains under validation; individual experiments are not general effectiveness ratings.
+
 ## Project Status
 
 Active development and validation within a private software environment.

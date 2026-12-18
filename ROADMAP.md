@@ -28,13 +28,14 @@ This employer-facing roadmap connects my cybersecurity education, practical lear
 
 ## 2. Guardian — AI Code Protection
 
-[Case study](projects/code_guardian.md) · [Public showcase](https://github.com/Lukson1908/guardian-showcase)
+[Case study](projects/code_guardian.md) · [Experimental benchmark series](projects/guardian-benchmarks.md) · [Public showcase](https://github.com/Lukson1908/guardian-showcase)
 
 | Priority | Workstream | Status | Next evidence / outcome |
 | --- | --- | --- | --- |
 | P0 | Security-rule coverage and regression prevention | In progress / validation | Complete independent acceptance of automated controls and negative tests |
 | P0 | CI/CD integrity and human approval governance | In progress / validation | Demonstrate that unapproved or unverified changes cannot be accepted in a controlled test |
 | P0 | N+1 and resource-efficiency protection | In progress / validation | Validate static analysis, request budgets, monitoring and regression tests |
+| P1 | Experimental benchmark series | Experiment 01 recorded — CONDITIONAL GO; further validation planned | Evaluate a new unseen corpus, broader controls and more repetitions; compare against the historical benchmark |
 | P1 | Senior-engineering quality standards | In progress / validation | Demonstrate rule coverage and evidence-based semantic review; do not imply senior professional experience |
 | P1 | Evidence-driven engineering and structured agent planning | In progress / validation | Validate planning contracts, risk checks, handoffs and acceptance criteria |
 | P2 | Usable owner approval workflow | Planned | Evaluate a secure approval demonstration without exposing credentials or internal controls |
@@ -75,7 +76,8 @@ Individual merged changes do not establish that the whole platform or security f
 
 - [ ] Publish a small synthetic Cyber Essentials assessment covering the five technical control areas.
 - [ ] Publish a networking or Linux lab with personally reproducible commands and results.
-- [ ] Publish a Guardian control demonstration using synthetic code and documented negative tests.
+- [x] Publish the sanitised results of [Guardian Experiment 01](projects/guardian-benchmarks.md#experiment-01--comparative-code-review-benchmark); CONDITIONAL GO, further validation required.
+- [ ] Publish a follow-up Guardian control demonstration or benchmark using a new synthetic corpus and documented negative tests.
 - [ ] Publish an OPS Hub API-integrity case study using synthetic data.
 - [ ] Publish a dependency-remediation case study with a sanitised before/after example.
 - [ ] Add PowerShell security automation evidence after completing the exercise.
@@ -94,6 +96,7 @@ A dated, sanitised record of security and engineering assurance activities. It r
 | 17 December 2026 | OPS Hub | Security findings identified through routine checks; corrective updates applied and checked. | Merged; local verification recorded. |
 | 17 December 2026 | Guardian | Protective controls reviewed and improved. | Local validation recorded; final acceptance pending. |
 | 18 December 2026 | Guardian | Engineering assurance milestone integrated; development and review continue. | Merge confirmed; corresponding OPS Hub production deployment READY in Vercel. Full enforcement and final acceptance not established. |
+| 18 December 2026 | Guardian | Controlled synthetic code-review benchmark conducted and reviewed. | Seven incremental blocking-severity findings and three advisory findings recorded; CONDITIONAL GO. [Experiment 01](projects/guardian-benchmarks.md) |
 
 **Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
 
