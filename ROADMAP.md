@@ -71,6 +71,8 @@ Individual merged changes do not establish that the whole platform or security f
 
 ## 5. Portfolio evidence and review
 
+- [x] Publish a sanitised summary of historical engineering test results and confirmed production deployment records: [Verified Engineering Evidence](README.md#verified-engineering-evidence).
+
 - [ ] Publish a small synthetic Cyber Essentials assessment covering the five technical control areas.
 - [ ] Publish a networking or Linux lab with personally reproducible commands and results.
 - [ ] Publish a Guardian control demonstration using synthetic code and documented negative tests.
@@ -91,7 +93,7 @@ A dated, sanitised record of security and engineering assurance activities. It r
 | 14 December 2026 | OPS Hub | Corrective change integrated. | Merged; production verification not established by this entry. |
 | 17 December 2026 | OPS Hub | Security findings identified through routine checks; corrective updates applied and checked. | Merged; local verification recorded. |
 | 17 December 2026 | Guardian | Protective controls reviewed and improved. | Local validation recorded; final acceptance pending. |
-| 18 December 2026 | Guardian | Continued engineering assurance and review. | In progress; final acceptance not claimed. |
+| 18 December 2026 | Guardian | Engineering assurance milestone integrated; development and review continue. | Merge confirmed; corresponding OPS Hub production deployment READY in Vercel. Full enforcement and final acceptance not established. |
 
 **Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
 
