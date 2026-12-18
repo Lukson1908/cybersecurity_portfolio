@@ -81,4 +81,18 @@ Individual merged changes do not establish that the whole platform or security f
 
 Before changing a status, verify the latest authoritative record. Separate local tests, independent review, merge and production verification. Do not publish private issue links, source code, vulnerabilities, credentials, customer data, internal logs or operational configurations. Never present AI-generated implementation as personally authored code or planned learning as a completed qualification.
 
+## 6. Security activity and progress log
+
+A dated, sanitised record of security and engineering assurance activities. It records documented findings, responses, remediation and verification milestones without disclosing vulnerability details. Dates refer to documented milestones, not necessarily the original date of detection.
+
+| Date (UTC) | Project | Activity | Recorded outcome |
+| --- | --- | --- | --- |
+| 13 December 2026 | OPS Hub | An issue was identified, investigated and a corrective change prepared. | Remediation and regression testing recorded. |
+| 14 December 2026 | OPS Hub | Corrective change integrated. | Merged; production verification not established by this entry. |
+| 17 December 2026 | OPS Hub | Security findings identified through routine checks; corrective updates applied and checked. | Merged; local verification recorded. |
+| 17 December 2026 | Guardian | Protective controls reviewed and improved. | Local validation recorded; final acceptance pending. |
+| 18 December 2026 | Guardian | Continued engineering assurance and review. | In progress; final acceptance not claimed. |
+
+**Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
+
 The private engineering tracker remains the source of detailed OPS Hub and Guardian execution tasks. This roadmap is the single public career-level summary and should be updated rather than duplicated.
