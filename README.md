@@ -81,6 +81,10 @@ NPA Cybersecurity — SCQF Level 6
 - **Networking Essentials — Edinburgh College** | College assessment successfully passed.
 - **Linux Fundamentals — Edinburgh College** | College assessment successfully passed.
 
+## Career and Project Roadmap
+
+[View the cybersecurity career and project roadmap](ROADMAP.md) — current milestones, status definitions and planned portfolio evidence across education, Guardian, OPS Hub and Learnest.
+
 ## Current Learning Roadmap
 
 - PowerShell scripting and automation: planned practical development in system administration, network diagnostics, security auditing and API/CLI automation.
