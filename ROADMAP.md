@@ -1,0 +1,84 @@
+# Cybersecurity Career & Project Roadmap
+
+**Updated: 18 December 2026 | Owner: Lukasz Aleksandrowicz**
+
+This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. My original concepts, architecture, requirements, project direction and approval responsibilities are distinct from AI-assisted code implementation.
+
+## Status definitions
+
+- **Completed** — a recorded educational achievement or a finished, defined portfolio milestone.
+- **Merged** — an engineering change integrated into the source repository; this does not establish production verification.
+- **In progress / validation** — work is being implemented or reviewed; final acceptance is not claimed.
+- **Planned** — a future objective, not an existing qualification or capability.
+
+## 1. Career and education
+
+| Priority | Milestone | Status | Next evidence / outcome |
+| --- | --- | --- | --- |
+| P0 | Trainee Cyber Essentials Assessor pathway | In progress | Study the five control areas; prepare an assessment example and seek supervised opportunities |
+| P0 | UK entry-level cybersecurity applications | In progress | Tailor CV and cover letters for relevant Edinburgh, Scotland and remote UK roles |
+| P0 | NPA Cybersecurity — SCQF Level 6 | In progress | Complete programme and retain assessment evidence |
+| P1 | Cisco Python Essentials 1 | Completed | [Credential](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url) |
+| P1 | Networking Essentials | Completed college assessment | Document a reproducible network diagnostic exercise |
+| P1 | Linux Fundamentals | Completed college assessment | Document a Linux hardening exercise |
+| P1 | PowerShell scripting and automation | Planned | Build a small read-only system and security inventory script |
+| P1 | Practical cybersecurity labs | Planned | Publish safe, reproducible exercises with findings and remediation |
+| P1 | CV, LinkedIn and public portfolio | In progress | Maintain accurate claims, project links and evidence |
+| P2 | Advanced Entry education pathway | Planned | Verify eligibility and progression options with institutions |
+
+## 2. Guardian — AI Code Protection
+
+[Case study](projects/code_guardian.md) · [Public showcase](https://github.com/Lukson1908/guardian-showcase)
+
+| Priority | Workstream | Status | Next evidence / outcome |
+| --- | --- | --- | --- |
+| P0 | Security-rule coverage and regression prevention | In progress / validation | Complete independent acceptance of automated controls and negative tests |
+| P0 | CI/CD integrity and human approval governance | In progress / validation | Demonstrate that unapproved or unverified changes cannot be accepted in a controlled test |
+| P0 | N+1 and resource-efficiency protection | In progress / validation | Validate static analysis, request budgets, monitoring and regression tests |
+| P1 | Senior-engineering quality standards | In progress / validation | Demonstrate rule coverage and evidence-based semantic review; do not imply senior professional experience |
+| P1 | Evidence-driven engineering and structured agent planning | In progress / validation | Validate planning contracts, risk checks, handoffs and acceptance criteria |
+| P2 | Usable owner approval workflow | Planned | Evaluate a secure approval demonstration without exposing credentials or internal controls |
+| P2 | Standalone product feasibility | Planned / deferred | Consider only after core controls are validated |
+
+**Current overall status:** active development and independent validation. Final enforcement and production acceptance are not claimed. Private test reports and security details remain private.
+
+## 3. OPS Hub — Secure Business Automation
+
+[Case study](projects/ops-hub.md) · [Public showcase](https://github.com/Lukson1908/ops-hub-showcase)
+
+| Priority | Workstream | Status | Next evidence / outcome |
+| --- | --- | --- | --- |
+| P0 | Dependency and supply-chain remediation | Merged milestone | Prepare a sanitised dependency-audit case study; verify current evidence separately |
+| P0 | Third-party API data integrity | Merged milestone; follow-on safeguards in validation | Demonstrate safe partial updates, explicit confirmation and regression prevention using synthetic data |
+| P1 | AI agent governance and read-only analysis | In progress / validation | Document least-privilege principles, human oversight and evidence-based change review |
+| P1 | Authorisation, resource efficiency and observability | In progress / validation | Publish a synthetic benchmark and describe its limitations |
+| P1 | Data provenance and policy compliance | In progress / validation | Show how provenance, consent and publication eligibility are kept distinct |
+| P1 | Risk assessment and engineering audit | In progress / validation | Produce a high-level risk register and evidence-to-decision example |
+| P1 | Resilience, backup and recovery | Planned / open workstream | Demonstrate recovery objectives and a safe restore exercise |
+| P2 | Operational automation reliability | In progress / validation | Document bounded retries, safe failure handling and quality checks |
+| P2 | Secure interface and user workflows | In progress / validation | Describe design controls and distinguish prototypes from deployed functionality |
+
+Individual merged changes do not establish that the whole platform or security framework is production-verified.
+
+## 4. Learnest — AI Learning Application
+
+[Public showcase](https://github.com/Lukson1908/Learnest)
+
+| Priority | Workstream | Status | Next evidence / outcome |
+| --- | --- | --- | --- |
+| P2 | Secure AI learning application | In progress | Maintain the public overview and distinguish design from implementation |
+| P2 | Privacy and education integrations | Planned portfolio evidence | Document a high-level data-flow diagram and privacy considerations |
+
+## 5. Portfolio evidence and review
+
+- [ ] Publish a small synthetic Cyber Essentials assessment covering the five technical control areas.
+- [ ] Publish a networking or Linux lab with personally reproducible commands and results.
+- [ ] Publish a Guardian control demonstration using synthetic code and documented negative tests.
+- [ ] Publish an OPS Hub API-integrity case study using synthetic data.
+- [ ] Publish a dependency-remediation case study with a sanitised before/after example.
+- [ ] Add PowerShell security automation evidence after completing the exercise.
+- [ ] Link verified evidence from the public case studies and professional profile.
+
+Before changing a status, verify the latest authoritative record. Separate local tests, independent review, merge and production verification. Do not publish private issue links, source code, vulnerabilities, credentials, customer data, internal logs or operational configurations. Never present AI-generated implementation as personally authored code or planned learning as a completed qualification.
+
+The private engineering tracker remains the source of detailed OPS Hub and Guardian execution tasks. This roadmap is the single public career-level summary and should be updated rather than duplicated.
