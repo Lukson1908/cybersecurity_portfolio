@@ -1,6 +1,6 @@
 # Cybersecurity Career & Project Roadmap
 
-**Updated: 18 December 2026 | Owner: Lukasz Aleksandrowicz**
+**Updated: 21 December 2026 | Owner: Lukasz Aleksandrowicz**
 
 This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. My original concepts, architecture, requirements, project direction and approval responsibilities are distinct from AI-assisted code implementation.
 
@@ -13,18 +13,21 @@ This employer-facing roadmap connects my cybersecurity education, practical lear
 
 ## 1. Career and education
 
-| Priority | Milestone | Status | Next evidence / outcome |
-| --- | --- | --- | --- |
-| P0 | Trainee Cyber Essentials Assessor pathway | In progress | Study the five control areas; prepare an assessment example and seek supervised opportunities |
-| P0 | UK entry-level cybersecurity applications | In progress | Tailor CV and cover letters for relevant Edinburgh, Scotland and remote UK roles |
-| P0 | NPA Cybersecurity — SCQF Level 6 | In progress | Complete programme and retain assessment evidence |
-| P1 | Cisco Python Essentials 1 | Completed | [Credential](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url) |
-| P1 | Networking Essentials | Completed college assessment | Document a reproducible network diagnostic exercise |
-| P1 | Linux Fundamentals | Completed college assessment | Document a Linux hardening exercise |
-| P1 | PowerShell scripting and automation | Planned | Build a small read-only system and security inventory script |
-| P1 | Practical cybersecurity labs | Planned | Publish safe, reproducible exercises with findings and remediation |
-| P1 | CV, LinkedIn and public portfolio | In progress | Maintain accurate claims, project links and evidence |
-| P2 | Advanced Entry education pathway | Planned | Verify eligibility and progression options with institutions |
+| Priority | Milestone | Status | Date / target | Next evidence / outcome |
+| --- | --- | --- | --- | --- |
+| P0 | Trainee Cyber Essentials Assessor pathway | In progress | Jan–Mar 2027 | Study the five control areas; prepare an assessment example and seek supervised opportunities |
+| P0 | UK entry-level cybersecurity applications | In progress | Ongoing, weekly review from Jan 2027 | Tailor CV and cover letters for relevant Edinburgh, Scotland and remote UK roles |
+| P0 | NPA Cybersecurity — SCQF Level 6 | In progress | 2026–27; college timetable | Complete programme and retain assessment evidence |
+| P1 | Cisco Python Essentials 1 | Completed | 10 Dec 2026 | [Credential](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url) |
+| P1 | Networking Essentials | Completed college assessment | Dec 2026 (assessment) | Document a reproducible network diagnostic exercise |
+| P1 | Linux Fundamentals | Completed college assessment | Dec 2026 (assessment) | Document a Linux hardening exercise |
+| P1 | PowerShell scripting and automation | Planned | Jan 2027 | Build a small read-only system and security inventory script |
+| P1 | Practical cybersecurity labs | Planned | Jan–Feb 2027 | Publish safe, reproducible exercises with findings and remediation |
+| P1 | CV, LinkedIn and public portfolio | In progress | Dec 2026; ongoing | Maintain accurate claims, project links and evidence |
+| P1 | Responsible vulnerability disclosure and authorised practice | Planned | Feb–Mar 2027 | Complete practice labs, review programme scope and prepare a reproducible sample report; no unauthorised testing |
+| P2 | Advanced Entry education pathway | Planned | Jan–Mar 2027 | Verify eligibility and progression options with institutions |
+
+**Scheduling note:** future dates are indicative personal targets, not guaranteed completion dates or confirmed institutional deadlines. Where only the month of a college assessment is recorded, no exact day is claimed.
 
 ## 2. Guardian — AI Code Protection
 
@@ -35,13 +38,13 @@ This employer-facing roadmap connects my cybersecurity education, practical lear
 | P0 | Security-rule coverage and regression prevention | In progress / validation | Complete independent acceptance of automated controls and negative tests |
 | P0 | CI/CD integrity and human approval governance | In progress / validation | Demonstrate that unapproved or unverified changes cannot be accepted in a controlled test |
 | P0 | N+1 and resource-efficiency protection | In progress / validation | Validate static analysis, request budgets, monitoring and regression tests |
-| P1 | Experimental benchmark series | Experiment 01 recorded — CONDITIONAL GO; further validation planned | Evaluate a new unseen corpus, broader controls and more repetitions; compare against the historical benchmark |
+| P1 | Experimental benchmark series | Experiment 01 recorded — CONDITIONAL GO; candidate follow-up results reported 21 Dec 2026 | Independently review candidate follow-up methodology and repeat on a fresh corpus before an acceptance decision |
 | P1 | Senior-engineering quality standards | In progress / validation | Demonstrate rule coverage and evidence-based semantic review; do not imply senior professional experience |
 | P1 | Evidence-driven engineering and structured agent planning | In progress / validation | Validate planning contracts, risk checks, handoffs and acceptance criteria |
 | P2 | Usable owner approval workflow | Planned | Evaluate a secure approval demonstration without exposing credentials or internal controls |
 | P2 | Standalone product feasibility | Planned / deferred | Consider only after core controls are validated |
 
-**Current overall status:** active development and independent validation. Final enforcement and production acceptance are not claimed. Private test reports and security details remain private.
+**Current overall status (21 Dec 2026):** Guardian 2.3.0 candidate remains under independent validation; reported checks do not establish acceptance. The candidate is not merged or approved for production. Next target: complete scoped review and publish a reproducible synthetic demonstration in Q1 2027, subject to evidence. Private test reports and security details remain private.
 
 ## 3. OPS Hub — Secure Business Automation
 
@@ -85,18 +88,33 @@ Individual merged changes do not establish that the whole platform or security f
 
 Before changing a status, verify the latest authoritative record. Separate local tests, independent review, merge and production verification. Do not publish private issue links, source code, vulnerabilities, credentials, customer data, internal logs or operational configurations. Never present AI-generated implementation as personally authored code or planned learning as a completed qualification.
 
+### Proposed evidence delivery schedule — Q1 2027
+
+| Target | Deliverable | Completion criterion |
+| --- | --- | --- |
+| January | Cyber Essentials sample assessment | Five technical control areas, evidence checklist and an example remediation plan, clearly labelled as a learning exercise |
+| January | Networking or Linux lab | Reproducible commands, expected and observed results, and a concise write-up |
+| January–February | PowerShell automation | Read-only inventory script demonstrated on an authorised lab environment |
+| February | Application security practice | Authorised training lab write-up with evidence and remediation; no third-party systems outside approved scope |
+| February–March | Guardian follow-up benchmark | Review methodology, limitations and negative controls; distinguish reported and independently verified results |
+| March | Portfolio and career review | Assess evidence quality, applications, mentorship and education progression; revise targets |
+
 ## 6. Security activity and progress log
 
 A dated, sanitised record of security and engineering assurance activities. It records documented findings, responses, remediation and verification milestones without disclosing vulnerability details. Dates refer to documented milestones, not necessarily the original date of detection.
 
 | Date (UTC) | Project | Activity | Recorded outcome |
 | --- | --- | --- | --- |
+| December 2026 | Education | Networking Essentials and Linux college assessments passed. | College assessments; separate certification badges are not claimed. |
+| 10 December 2026 | Education | Cisco Python Essentials 1 completed. | [Public credential](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url); completion date from learning record. |
 | 13 December 2026 | OPS Hub | An issue was identified, investigated and a corrective change prepared. | Remediation and regression testing recorded. |
 | 14 December 2026 | OPS Hub | Corrective change integrated. | Merged; production verification not established by this entry. |
+| 15 December 2026 | Portfolio | Public portfolio repository created. | [Portfolio repository](https://github.com/Lukson1908/cybersecurity_portfolio). |
 | 17 December 2026 | OPS Hub | Security findings identified through routine checks; corrective updates applied and checked. | Merged; local verification recorded. |
 | 17 December 2026 | Guardian | Protective controls reviewed and improved. | Local validation recorded; final acceptance pending. |
 | 18 December 2026 | Guardian | Engineering assurance milestone integrated; development and review continue. | Merge confirmed; corresponding OPS Hub production deployment READY in Vercel. Full enforcement and final acceptance not established. |
 | 18 December 2026 | Guardian | Controlled synthetic code-review benchmark conducted and reviewed. | Seven incremental blocking-severity findings and three advisory findings recorded; CONDITIONAL GO. [Experiment 01](projects/guardian-benchmarks.md) |
+| 21 December 2026 | Guardian | Candidate 2.3.0 submitted for independent review; internal follow-up benchmark results reported. | Candidate NO-GO for merge and production; [provisional evidence](projects/guardian-benchmarks.md#21-december-2026--candidate-follow-up-status). |
 
 **Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
 

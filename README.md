@@ -1,12 +1,14 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
+*Last updated: 21 December 2026*
+
 ## About Me
 
 I am a cybersecurity student at Edinburgh College with a strong interest in application security, secure software development, automation and artificial intelligence.
 
 Alongside my studies, I develop practical technology projects, focusing on security, data protection, software reliability and the responsible use of AI.
 
-My goal is to build a professional career in cybersecurity while continuously developing my technical knowledge and practical skills.
+My goal is to secure my first professional cybersecurity role in the UK, ideally as a trainee Cyber Essentials Assessor under mentorship, or in junior cybersecurity, application security, DevSecOps or security automation. I am interested in opportunities in Edinburgh, across Scotland and remotely within the UK.
 
 ## Projects
 
@@ -29,6 +31,8 @@ Key areas:
 ### OPS Hub — Business Automation Platform
 
 An e-commerce management and automation platform integrating AI agents, external services and business operations.
+
+[Explore the OPS Hub case study](projects/ops-hub.md) · [Public showcase](https://github.com/Lukson1908/ops-hub-showcase)
 
 Key areas:
 
@@ -61,6 +65,8 @@ An ongoing iOS educational application project combining artificial intelligence
 ### Guardian — Experimental benchmark evidence
 
 **18 December 2026 · Experiment 01 (CONDITIONAL GO):** In a controlled synthetic TypeScript comparison, the existing checks identified 5 of 24 seeded defects and the combined checks with Guardian identified 15 of 24. Guardian added seven blocking-severity findings and three advisory findings. No clean controls were flagged (0/6). This is one internal experiment, not a general effectiveness or production-readiness claim. [Read the experimental methodology, results and limitations](projects/guardian-benchmarks.md).
+
+**21 December 2026 · Guardian 2.3.0 candidate:** A follow-up internal benchmark was reported as improving from 12/60 to 29/60 seeded defects detected under that benchmark’s scoring. It still missed 31/60; the report recorded 0/60 false blocks. The candidate remains NO-GO for merge and production pending independent review; these are provisional reported results, not a completed independent evaluation. [Read the candidate status and limitations](projects/guardian-benchmarks.md#21-december-2026--candidate-follow-up-status).
 
 ### Production deployment evidence
 
@@ -105,12 +111,12 @@ READY confirms a successful deployment state, not successful end-to-end testing,
 
 **Edinburgh College**
 
-NPA Cybersecurity — SCQF Level 6
+NPA Cybersecurity — SCQF Level 6 (in progress; 2026–27 academic year)
 
 ## Certifications and Achievements
 
-- **Python Essentials 1 — Cisco Networking Academy** | [Verify Credential on Credly](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url)
-- **Networking Essentials — Edinburgh College** | College assessment successfully passed.
+- **Python Essentials 1 — Cisco Networking Academy** | Completed 10 December 2026 | [Verify Credential on Credly](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url)
+- **Networking Essentials — Edinburgh College** | College assessment passed (December 2026).
 - **Linux Fundamentals — Edinburgh College** | College assessment successfully passed.
 
 ## Career and Project Roadmap
@@ -122,6 +128,9 @@ NPA Cybersecurity — SCQF Level 6
 - PowerShell scripting and automation: planned practical development in system administration, network diagnostics, security auditing and API/CLI automation.
 - Cyber Essentials Assessor pathway: exploring trainee opportunities and developing relevant knowledge.
 - Practical cybersecurity lab: planned hands-on exercises and documented learning outcomes.
+- Responsible vulnerability disclosure: planned practice in authorised labs and programmes, with scope verification and evidence-based reporting.
+
+[Indicative Q1 2027 milestone schedule](ROADMAP.md#proposed-evidence-delivery-schedule--q1-2027).
 
 These are development objectives, not completed qualifications.
 

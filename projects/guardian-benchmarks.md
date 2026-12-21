@@ -43,6 +43,12 @@ The dated private engineering report and associated GitHub records document the 
 
 **Lukasz Aleksandrowicz:** original project concept, architecture, requirements, development direction and approval responsibilities. Implementation and experimental execution were AI-assisted; Guardian supplied the additional diagnostics.
 
+## 21 December 2026 — Candidate follow-up status
+
+Guardian 2.3.0 was submitted for independent acceptance review. The candidate engineering report records a separate internal synthetic benchmark with a baseline of 12/60 and a candidate result of 29/60 (an increase of 17 detections, or 28.3 percentage points). It reports 31/60 missed defects and 0/60 false blocks under its reported scoring. These figures were checked against the dated submission record; the raw benchmark archive and scoring have not been independently audited for publication.
+
+**Status: NO-GO for merge and production.** This is provisional candidate evidence, not an accepted second experiment, a production result or an external security certification. The corpus differs from Experiment 01; its counts must not be combined with or treated as a direct version-to-version comparison against Experiment 01. Further review of methodology, coverage and negative controls is required.
+
 ### Next experiment — planned
 
 - Evaluate a new, previously unseen synthetic test corpus with a broader range of defects and clean controls.
@@ -50,6 +56,6 @@ The dated private engineering report and associated GitHub records document the 
 - Compare the same baseline and Guardian-enabled pipeline, preserving Experiment 01 as the historical reference.
 - Increase repeat counts and, where feasible, arrange independent evaluation.
 
-No subsequent result is claimed yet.
+No final independently accepted follow-up result is claimed yet.
 
 [Guardian project case study](code_guardian.md) · [Career roadmap](../ROADMAP.md) · [Public Guardian showcase](https://github.com/Lukson1908/guardian-showcase)
