@@ -1,6 +1,6 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
-*Last updated: 21 December 2026*
+*Last updated: 24 December 2026*
 
 ## About Me
 
@@ -16,7 +16,9 @@ My goal is to secure my first professional cybersecurity role in the UK, ideally
 
 An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
 
-[Explore Guardian — Project Case Study](projects/code_guardian.md) · [Experimental benchmark series](projects/guardian-benchmarks.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
+**Current release: Guardian 2.3.0**, in use in the OPS Hub development workflow since 23 December 2026. It was released under a documented owner exception, because two of its acceptance criteria were not met.
+
+[Explore Guardian — Project Case Study](projects/code_guardian.md) · [Workflow diagram](projects/code_guardian.md#security-workflow) · [Experimental benchmark series](projects/guardian-benchmarks.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
 
 Key areas:
 
@@ -32,7 +34,7 @@ Key areas:
 
 An e-commerce management and automation platform integrating AI agents, external services and business operations.
 
-[Explore the OPS Hub case study](projects/ops-hub.md) · [Public showcase](https://github.com/Lukson1908/ops-hub-showcase)
+[Explore the OPS Hub case study](projects/ops-hub.md) · [Delivery workflow diagram](projects/ops-hub.md#delivery-workflow) · [Public showcase](https://github.com/Lukson1908/ops-hub-showcase)
 
 Key areas:
 
@@ -52,7 +54,7 @@ An ongoing iOS educational application project combining artificial intelligence
 
 ## Verified Engineering Evidence
 
-**Evidence reviewed: 18 December 2026.** Selected, sanitised outcomes cross-checked against private GitHub engineering records and Vercel deployment metadata.
+**Evidence reviewed: 24 December 2026.** Selected, sanitised outcomes cross-checked against private GitHub engineering records and Vercel deployment metadata.
 
 | Date (UTC) | Project | Documented evidence | Verification scope |
 | --- | --- | --- | --- |
@@ -61,12 +63,14 @@ An ongoing iOS educational application project combining artificial intelligence
 | 17 December 2026 | OPS Hub | Security findings addressed; corrective update checked and merged. | Local audit and GitHub merge record; no general security guarantee. |
 | 17 December 2026 | Guardian | 797/797 targeted automated tests passed; separate AI-assisted review recorded a passing result for a defined subset. | Local test report and scoped review; overall acceptance pending. |
 | 18 December 2026 | Guardian | A further engineering assurance milestone merged into the source repository. | GitHub merge confirmed; full enforcement and final acceptance not established. |
+| 22 December 2026 | OPS Hub | A high-severity dependency advisory was remediated; the production dependency audit then reported no known vulnerabilities. | Project audit record and GitHub merge record; valid at the time of the check only. |
+| 23 December 2026 | Guardian | Version 2.3.0 released: 9,050 automated tests passed, 62 skipped, none failed. | CI record, AI-assisted independent review, owner approval and merge; released under a documented exception. |
 
 ### Guardian — Experimental benchmark evidence
 
 **18 December 2026 · Experiment 01 (CONDITIONAL GO):** In a controlled synthetic TypeScript comparison, the existing checks identified 5 of 24 seeded defects and the combined checks with Guardian identified 15 of 24. Guardian added seven blocking-severity findings and three advisory findings. No clean controls were flagged (0/6). This is one internal experiment, not a general effectiveness or production-readiness claim. [Read the experimental methodology, results and limitations](projects/guardian-benchmarks.md).
 
-**21 December 2026 · Guardian 2.3.0 candidate:** A follow-up internal benchmark was reported as improving from 12/60 to 29/60 seeded defects detected under that benchmark’s scoring. It still missed 31/60; the report recorded 0/60 false blocks. The candidate remains NO-GO for merge and production pending independent review; these are provisional reported results, not a completed independent evaluation. [Read the candidate status and limitations](projects/guardian-benchmarks.md#21-december-2026--candidate-follow-up-status).
+**23 December 2026 · Guardian 2.3.0 release test (FAIL, released with an exception):** On 60 previously unseen synthetic code pairs, version 2.3.0 identified 24 defects, compared with 8 for version 2.2.0, and lost no earlier detection. It still missed 36 of 60, and did not meet two acceptance criteria: precision of new alerts and zero blocked correct examples. I approved the release because it performed better than the version already in use; the test result remains recorded as a FAIL. [Read the results and limitations](projects/guardian-benchmarks.md#23-december-2026--guardian-230-release-test).
 
 ### Production deployment evidence
 
@@ -77,6 +81,7 @@ Vercel records for OPS Hub confirm that the corresponding integrated revisions r
 | 14 December 2026 | OPS Hub corrective release | Production — READY |
 | 17 December 2026 | OPS Hub maintenance and remediation release | Production — READY |
 | 18 December 2026 | OPS Hub release including a Guardian engineering milestone | Production — READY |
+| 23 December 2026 | OPS Hub release including Guardian 2.3.0 | Production — READY |
 
 READY confirms a successful deployment state, not successful end-to-end testing, active enforcement of every control or proof of an absence of vulnerabilities. Test counts above describe separate historical runs and must not be added together or treated as current coverage.
 

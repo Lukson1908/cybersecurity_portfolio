@@ -45,17 +45,50 @@ The dated private engineering report and associated GitHub records document the 
 
 ## 21 December 2026 — Candidate follow-up status
 
+> **Historical entry.** It records the position on 21 December 2026. Version 2.3.0 was later revised, retested and released; see the [release test of 23 December 2026](#23-december-2026--guardian-230-release-test).
+
 Guardian 2.3.0 was submitted for independent acceptance review. The candidate engineering report records a separate internal synthetic benchmark with a baseline of 12/60 and a candidate result of 29/60 (an increase of 17 detections, or 28.3 percentage points). It reports 31/60 missed defects and 0/60 false blocks under its reported scoring. These figures were checked against the dated submission record; the raw benchmark archive and scoring have not been independently audited for publication.
 
-**Status: NO-GO for merge and production.** This is provisional candidate evidence, not an accepted second experiment, a production result or an external security certification. The corpus differs from Experiment 01; its counts must not be combined with or treated as a direct version-to-version comparison against Experiment 01. Further review of methodology, coverage and negative controls is required.
+**Status on 21 December 2026: NO-GO for merge and production.** This is provisional candidate evidence, not an accepted second experiment, a production result or an external security certification. The corpus differs from Experiment 01; its counts must not be combined with or treated as a direct version-to-version comparison against Experiment 01. Further review of methodology, coverage and negative controls is required.
+
+## 23 December 2026 — Guardian 2.3.0 release test
+
+**Test outcome:** FAIL — two of the acceptance criteria were not met.  
+**Release decision:** approved by the project owner under a documented exception limited to those two criteria and this version.
+
+### Method
+
+A separate AI agent, without access to the repository, the tool or earlier test sets, prepared 60 new synthetic code pairs. Each pair contained a defective and a correct variant: 36 concurrency, 12 repeated input/output (N+1) and 12 silent-failure cases. The tool and scoring rules were frozen before the set was opened, and the set was used once.
+
+### Results
+
+| Measure | 2.2.0 | 2.3.0 | Required | Result |
+| --- | ---: | ---: | ---: | --- |
+| Defects identified, including one rule that requests review | 8/60 | 24/60 | at least +6 | PASS |
+| Defects identified by blocking or warning findings only | 8/60 | 16/60 | — | Reported |
+| Precision of new blocking and warning alerts | — | 17/28 (60.7%) | at least 90% | **FAIL** |
+| Correct variants blocked | 14 | 4 | 0 | **FAIL** |
+| Earlier detections lost | — | 0 | 0 | PASS |
+
+Version 2.3.0 did not identify 36 of the 60 defects. An earlier attempt on a different unseen set on 22 December 2026 also failed, with 22 of 60 defects identified.
+
+### Why it was released
+
+Version 2.3.0 identified more defects than the version already in use, blocked fewer correct examples and lost no earlier detection. The exception did not change the test result or the criteria for later versions. After the test, further corrections were made and reviewed; results on the same set after those corrections are regression checks, not a new blind test.
+
+The release followed 9,050 passing automated tests (62 skipped, none failed), an AI-assisted review by a different AI system from the one that wrote the code, and my approval.
+
+### Limitations
+
+The test is small, synthetic and internal. Some defect types are represented by only 12 pairs. It must not be combined with Experiment 01 or the 21 December candidate figures, which used different sets and scoring. The review was not an external professional audit. The figures were checked against the private engineering report; the raw archive is not public.
 
 ### Next experiment — planned
 
-- Evaluate a new, previously unseen synthetic test corpus with a broader range of defects and clean controls.
+- Evaluate a further, previously unseen synthetic test corpus with a broader range of defects and clean controls.
 - Define scoring and acceptance criteria before running the experiment.
 - Compare the same baseline and Guardian-enabled pipeline, preserving Experiment 01 as the historical reference.
 - Increase repeat counts and, where feasible, arrange independent evaluation.
 
-No final independently accepted follow-up result is claimed yet.
+No result on this page is an external certification or a general measure of effectiveness.
 
 [Guardian project case study](code_guardian.md) · [Career roadmap](../ROADMAP.md) · [Public Guardian showcase](https://github.com/Lukson1908/guardian-showcase)

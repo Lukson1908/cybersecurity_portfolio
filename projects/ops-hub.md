@@ -6,7 +6,7 @@ OPS Hub (Our Practical Solutions) is an independent business automation project 
 
 The platform is designed to centralise business operations while prioritising security, reliability, data protection and operational efficiency.
 
-[Explore OPS Hub — Project Case Study](projects/ops-hub.md)
+[OPS Hub public showcase](https://github.com/Lukson1908/ops-hub-showcase) · [Guardian case study](code_guardian.md) · [Career and project roadmap](../ROADMAP.md)
 
 ## Key Cybersecurity Areas
 
@@ -59,9 +59,33 @@ The project follows a security-focused development approach incorporating preven
 
 Guardian, my independent AI code protection framework, is being developed within this environment to strengthen software security and engineering quality.
 
+## Delivery Workflow
+
+```mermaid
+flowchart TD
+    A[Owner decision and requirement] --> B[Requirements register]
+    B --> C[AI-assisted implementation]
+    C --> D[Guardian and automated tests]
+    D --> E[Independent review]
+    E --> F{Owner approval}
+    F -->|Changes needed| C
+    F -->|Approved| G[Merge and deployment]
+    G --> H[Verification in production]
+    H --> I[Dated evidence record]
+    I --> B
+```
+
+A task counts as complete only when the change works in production and there is dated evidence. Passing tests, a merge or a successful deployment are recorded as separate, earlier stages. The diagram shows the intended process at a high level; [Guardian's own workflow](code_guardian.md#security-workflow) shows the code-protection step in more detail.
+
 ## Project Status
 
-Active development and operational use, with ongoing security improvements and technical validation.
+**Updated: 24 December 2026.** Active development and operational use, with ongoing security improvements and technical validation.
+
+- **Verified in production:** consolidated dashboard data access (8 December) and controlled product-content updates, each checked against the live store after publication (24 December).
+- **Merged:** remediation of a high-severity dependency advisory (22 December) and a marketing report that uses one database query regardless of record count (23 December).
+- **Completed:** an AI-assisted requirements-traceability audit of 140 open or unmerged pull requests (24 December). No pull request was lost in full; individual gaps and priority items were recorded for follow-up.
+- **In validation:** extended protection against repeated database and API calls.
+- **Planned:** a backup-restore exercise, and a notification to the owner for every action and expense made by AI automation.
 
 ## Confidentiality
 

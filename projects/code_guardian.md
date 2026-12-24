@@ -19,6 +19,34 @@ The project addresses risks associated with AI-generated code through automated 
 - N+1 detection and resource efficiency
 - Automated testing and security monitoring
 
+## Security Workflow
+
+```mermaid
+flowchart TD
+    A[Approved requirement] --> B[Risk assessment and plan]
+    B --> C[AI-assisted implementation]
+    C --> D{Guardian checks on changed code}
+    D -->|Block: evidence of a defect| C
+    D -->|Review required: cannot be proven safe| E[Independent semantic review]
+    D -->|Pass| F[CI: tests, static analysis, dependency audit]
+    E -->|Fail| C
+    E -->|Pass| F
+    F -->|Fail| C
+    F -->|Pass| G{Owner approval}
+    G -->|Rejected| C
+    G -->|Approved| H[Merge and deployment]
+    H --> I[Production verification and evidence record]
+    I -.->|Lessons and new regression tests| B
+```
+
+The diagram shows the intended process at a high level. It does not describe the complete internal implementation, and full technical enforcement of every step is not yet established.
+
+| Outcome | Meaning |
+| --- | --- |
+| Block | The check found evidence of a defect. The change must be corrected. |
+| Review required | The tool cannot prove the change safe or unsafe. A reviewer other than the author must assess it. |
+| Pass | No rule was triggered. This is not proof that the code is correct; tests and approval still apply. |
+
 ## Technologies and Tools
 
 - GitHub and GitHub Actions
@@ -60,11 +88,19 @@ Guardian represents my ability to transform original ideas into practical techni
 
 ## Experimental Benchmarks
 
-[Experiment 01 — Comparative code-review benchmark (18 December 2026)](guardian-benchmarks.md#experiment-01--comparative-code-review-benchmark) documents a controlled synthetic TypeScript test, its recorded results, limitations and next steps. Guardian remains under validation; individual experiments are not general effectiveness ratings.
+- [Experiment 01 — Comparative code-review benchmark (18 December 2026)](guardian-benchmarks.md#experiment-01--comparative-code-review-benchmark): CONDITIONAL GO.
+- [Guardian 2.3.0 release test (23 December 2026)](guardian-benchmarks.md#23-december-2026--guardian-230-release-test): FAIL against two of its criteria; released under a documented owner exception.
+
+These are controlled synthetic tests with stated limitations. Individual experiments are not general effectiveness ratings.
 
 ## Project Status
 
-Active development and validation within a private software environment.
+**Updated: 24 December 2026.** Active development and use within a private software environment.
+
+- **Released:** Guardian 2.3.0 was merged and deployed on 23 December 2026, after automated tests, an AI-assisted independent review and my approval. The project record confirms that the new version assessed real pull requests after release.
+- **Improved in 2.3.0:** wider detection of concurrency errors and lost exceptions, and a shorter command-line check (median 32.5 s reduced to 2.6 s for eight changed files in an internal measurement).
+- **In validation:** extended protection against repeated database and API calls (N+1). An independent review on 24 December 2026 returned NO-GO, so it is not merged.
+- **Still open:** a post-release correction, full technical enforcement of owner review, and a new benchmark on unseen data.
 
 ## Confidentiality
 
