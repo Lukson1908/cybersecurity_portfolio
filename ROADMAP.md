@@ -17,18 +17,16 @@ This employer-facing roadmap connects my cybersecurity education, practical lear
 | Priority | Milestone | Status | Date / target | Next evidence / outcome |
 | --- | --- | --- | --- | --- |
 | P0 | Trainee Cyber Essentials Assessor pathway | In progress | Initial pathway target 31 Jan 2027 | Study the five control areas; prepare an assessment example and seek supervised opportunities |
-| P0 | UK entry-level cybersecurity applications | In progress | Ongoing, weekly review from Jan 2027 | Tailor CV and cover letters for relevant Edinburgh, Scotland and remote UK roles |
 | P0 | NPA Cybersecurity — SCQF Level 6 | In progress | 2026–27; college timetable | Complete programme and retain assessment evidence |
 | P1 | Cisco Python Essentials 1 | Completed | 10 Dec 2026 | [Credential](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url) |
 | P1 | Networking Essentials | Completed college assessment | Dec 2026 (assessment) | Document a reproducible network diagnostic exercise |
 | P1 | Linux Fundamentals | Completed college assessment | Dec 2026 (assessment) | Document a Linux hardening exercise |
 | P1 | PowerShell scripting and automation | Planned | Start Jan; target 15 Mar 2027 | Build a small read-only system and security inventory script |
 | P1 | Practical cybersecurity labs | Planned | Start Jan–Feb; target 31 Mar 2027 | Publish safe, reproducible exercises with findings and remediation |
-| P1 | CV, LinkedIn and public portfolio | In progress | Dec 2026; ongoing | Maintain accurate claims, project links and evidence |
 | P1 | Responsible vulnerability disclosure and authorised practice | Planned | Target 31 Mar 2027 | Complete practice labs, review programme scope and prepare a reproducible sample report; no unauthorised testing |
 | P2 | Advanced Entry education pathway | Planned | Jan–Mar 2027 | Verify eligibility and progression options with institutions |
 
-**Scheduling note:** future dates are indicative personal targets, not guaranteed completion dates or confirmed institutional deadlines. Where only the month of a college assessment is recorded, no exact day is claimed. Early evidence milestones below are intended as checkpoints ahead of the existing project target dates. The CV review target is 23 December 2026; OPS Hub architecture documentation is targeted for 15 February 2027, and the Learnest technical case study for 28 February 2027. The public Guardian case study is already available.
+**Scheduling note:** future dates are indicative personal targets, not guaranteed completion dates or confirmed institutional deadlines. Where only the month of a college assessment is recorded, no exact day is claimed. Early evidence milestones below are intended as checkpoints ahead of the existing project target dates. OPS Hub architecture documentation is targeted for 15 February 2027, and the Learnest technical case study for 28 February 2027. The public Guardian case study is already available.
 
 ## 2. Guardian — AI Code Protection
 
@@ -103,7 +101,6 @@ Before changing a status, verify the latest authoritative record. Separate local
 | January–February | PowerShell automation | Read-only inventory script demonstrated on an authorised lab environment |
 | February | Application security practice | Authorised training lab write-up with evidence and remediation; no third-party systems outside approved scope |
 | February–March | Guardian follow-up benchmark | New unseen test set and unchanged criteria; review methodology, limitations and negative controls; distinguish reported and independently verified results |
-| March | Portfolio and career review | Assess evidence quality, applications, mentorship and education progression; revise targets |
 
 ## 6. Security activity and progress log
 
