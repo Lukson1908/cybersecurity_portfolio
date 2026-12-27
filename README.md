@@ -1,6 +1,6 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
-*Last updated: 24 December 2026*
+*Last updated: 27 December 2026*
 
 ## About Me
 
@@ -54,7 +54,7 @@ An ongoing iOS educational application project combining artificial intelligence
 
 ## Verified Engineering Evidence
 
-**Evidence reviewed: 24 December 2026.** Selected, sanitised outcomes cross-checked against private GitHub engineering records and Vercel deployment metadata.
+**Evidence reviewed: 27 December 2026.** Selected, sanitised outcomes cross-checked against private GitHub engineering records and Vercel deployment metadata.
 
 | Date (UTC) | Project | Documented evidence | Verification scope |
 | --- | --- | --- | --- |
@@ -65,6 +65,7 @@ An ongoing iOS educational application project combining artificial intelligence
 | 18 December 2026 | Guardian | A further engineering assurance milestone merged into the source repository. | GitHub merge confirmed; full enforcement and final acceptance not established. |
 | 22 December 2026 | OPS Hub | A high-severity dependency advisory was remediated; the production dependency audit then reported no known vulnerabilities. | Project audit record and GitHub merge record; valid at the time of the check only. |
 | 23 December 2026 | Guardian | Version 2.3.0 released: 9,050 automated tests passed, 62 skipped, none failed. | CI record, AI-assisted independent review, owner approval and merge; released under a documented exception. |
+| 26 December 2026 | OPS Hub | A targeted server-side optimisation reduced the observed median function duration from 5.789 s to 2.195 s (62.1%) and mean CPU time from 4.649 s to 1.050 s (77.4%) in one production workflow; a follow-up regression test detected 13/13 selected mutations. | Small before/after production telemetry sample (7/6 observations for the main view); AI-assisted review, targeted local tests and subsequent successful CI and merge. Not a p95, full browser-load or platform-wide security claim. |
 
 ### Guardian — Experimental benchmark evidence
 
@@ -84,6 +85,16 @@ Vercel records for OPS Hub confirm that the corresponding integrated revisions r
 | 23 December 2026 | OPS Hub release including Guardian 2.3.0 | Production — READY |
 
 READY confirms a successful deployment state, not successful end-to-end testing, active enforcement of every control or proof of an absence of vulnerabilities. Test counts above describe separate historical runs and must not be added together or treated as current coverage.
+
+### Production performance and policy-integrity evidence — 26 December 2026
+
+A targeted optimisation in OPS Hub reduced redundant processing and was designed to retain existing media-use policy decisions. In a small production sample, the main internal list's median server-side function duration fell from 5.789 s to 2.195 s (62.1%), and mean CPU time fell from 4.649 s to 1.050 s (77.4%). Six post-change observations were compared with seven baseline observations. The first opening after a period of inactivity still took approximately 6 seconds.
+
+A separate follow-up change strengthened automated regression coverage, including 13 of 13 selected mutations detected during the scoped review and 1,107 targeted tests passed with one skipped. The follow-up added tests and evidence documentation rather than implementing the application optimisation itself.
+
+I commissioned and directed this work as the project owner, maintaining responsibility for requirements, security expectations and approval decisions. AI-assisted coding and review produced the technical implementation, tests and measurements. The underlying evidence is private and is not an external audit. These results do not demonstrate platform-wide performance or security, user-perceived page-load improvement, a reliable p95, or production equivalence of all policy decisions.
+
+[Read the OPS Hub case study and measurement limitations](projects/ops-hub.md#production-performance-and-policy-integrity-case-study)
 
 **Evidence transparency:** The underlying reports and deployment records are retained privately. These public summaries were cross-checked against those records but are not independently reproducible public test artefacts or third-party certifications. AI-assisted reviews are separate from the implementation work where documented; they are not external professional audits. My role is original concept and architecture, defining requirements, directing development, reviewing evidence and controlling approvals; code implementation and technical verification are AI-assisted.
 

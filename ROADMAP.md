@@ -1,6 +1,6 @@
 # Cybersecurity Career & Project Roadmap
 
-**Updated: 24 December 2026 | Owner: Lukasz Aleksandrowicz**
+**Updated: 27 December 2026 | Owner: Lukasz Aleksandrowicz**
 
 This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. My original concepts, architecture, requirements, project direction and approval responsibilities are distinct from AI-assisted code implementation.
 
@@ -57,6 +57,7 @@ This employer-facing roadmap connects my cybersecurity education, practical lear
 | P1 | AI agent governance and read-only analysis | In progress / validation | Document least-privilege principles, human oversight and evidence-based change review |
 | P1 | Requirements traceability | Audit completed 24 Dec 2026; follow-up open | Close the recorded gaps and describe the method in a sanitised example |
 | P1 | Authorisation, resource efficiency and observability | In progress; selected dashboard improvements verified in production on 8 Dec 2026 | Publish a synthetic benchmark and describe its limitations |
+| P1 | Server-side performance and policy-integrity regression protection | Scoped production measurement recorded 26 Dec 2026; follow-up test and evidence change merged; wider validation open | Collect larger comparable samples, evaluate p95 and post-inactivity behaviour, verify outstanding functional checks and decision equivalence where appropriate, and complete final evidence review |
 | P1 | Data provenance and policy compliance | In progress / validation | Show how provenance, consent and publication eligibility are kept distinct |
 | P1 | Risk assessment and engineering audit | In progress / validation | Produce a high-level risk register and evidence-to-decision example |
 | P1 | Resilience, backup and recovery | Planned / open workstream | Demonstrate recovery objectives and a safe restore exercise |
@@ -85,6 +86,7 @@ Individual merged changes do not establish that the whole platform or security f
 - [x] Publish the sanitised results of the [Guardian 2.3.0 release test](projects/guardian-benchmarks.md#23-december-2026--guardian-230-release-test), including its failed criteria.
 - [x] Publish high-level workflow diagrams for [Guardian](projects/code_guardian.md#security-workflow) and [OPS Hub](projects/ops-hub.md#delivery-workflow).
 - [ ] Publish a follow-up Guardian control demonstration or benchmark using a new synthetic corpus and documented negative tests.
+- [x] Publish the sanitised [OPS Hub production performance and policy-integrity case study](projects/ops-hub.md#production-performance-and-policy-integrity-case-study), including role attribution, sample sizes, measurement limitations and follow-up criteria.
 - [ ] Publish an OPS Hub API-integrity case study using synthetic data.
 - [ ] Publish a dependency-remediation case study with a sanitised before/after example.
 - [ ] Add PowerShell security automation evidence after completing the exercise.
@@ -99,6 +101,7 @@ Before changing a status, verify the latest authoritative record. Separate local
 | January | Cyber Essentials sample assessment | Five technical control areas, evidence checklist and an example remediation plan, clearly labelled as a learning exercise |
 | January | Networking or Linux lab | Reproducible commands, expected and observed results, and a concise write-up |
 | January–February | PowerShell automation | Read-only inventory script demonstrated on an authorised lab environment |
+| January–February | OPS Hub performance and policy-integrity follow-up | Collect a larger representative sample; distinguish warm and post-inactivity measurements, report p95 only when supported, verify outstanding functional and policy-integrity evidence, and record a scoped acceptance decision |
 | February | Application security practice | Authorised training lab write-up with evidence and remediation; no third-party systems outside approved scope |
 | February–March | Guardian follow-up benchmark | New unseen test set and unchanged criteria; review methodology, limitations and negative controls; distinguish reported and independently verified results |
 
@@ -122,6 +125,8 @@ A dated, sanitised record of security and engineering assurance activities. It r
 | 23 December 2026 | Guardian | Version 2.3.0 tested on unseen data, corrected, independently reviewed with AI assistance and released. | Merged and deployed; test FAIL on two criteria, released under a documented owner exception. [Results](projects/guardian-benchmarks.md#23-december-2026--guardian-230-release-test) |
 | 24 December 2026 | Guardian | Extension of N+1 protection independently reviewed. | NO-GO; not merged, corrections in progress. |
 | 24 December 2026 | OPS Hub | Requirements-traceability audit of 140 open or unmerged pull requests. | Audit completed; no pull request lost in full, follow-up items open. |
+| 26 December 2026 | OPS Hub | Targeted server-side optimisation measured against earlier production telemetry. | Main list median function duration 5.789 s → 2.195 s (7/6 observations); mean CPU time 4.649 s → 1.050 s. Small samples; no reliable p95 or full browser-load claim. |
+| 26 December 2026 | OPS Hub | Follow-up regression test and evidence review; initial deployment-attribution discrepancy corrected. | 13/13 selected mutations detected; 1,107 targeted tests passed, 1 skipped; repeat scoped AI-assisted review passed and subsequent CI succeeded. Follow-up merged; the wider programme remains open. |
 
 **Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
 
