@@ -2,9 +2,13 @@
 
 ## Project Overview
 
-Guardian is an ongoing independent cybersecurity and software quality project designed to improve the safety, reliability and integrity of AI-assisted software development.
+I created Guardian as an independent cybersecurity and software quality project because I wanted to improve the safety, reliability and integrity of AI-assisted software development.
 
-The project addresses risks associated with AI-generated code through automated security controls, engineering standards and structured verification processes.
+My aim is to address risks associated with AI-generated code through automated checks, engineering standards and structured verification. I do not treat a passing check as proof that software is secure.
+
+**Public showcase created:** 15 December 2026 · **Latest documented release:** 23 December 2026 · **Next portfolio checkpoint:** 15 January 2027 (case study review; not a release deadline).
+
+[Public showcase](https://github.com/Lukson1908/guardian-showcase) · [Roadmap](../ROADMAP.md#2-guardian--ai-code-protection)
 
 ## Key Security Areas
 
@@ -60,7 +64,7 @@ The diagram shows the intended process at a high level. It does not describe the
 
 ## My Role — Founder, System Designer & Project Owner
 
-Guardian originated entirely from my own vision, ideas and security concepts.
+I developed the original concept, requirements and security approach for Guardian.
 
 I am responsible for the project's overall strategy, system design, security requirements, protection mechanisms, engineering standards and development direction.
 
@@ -101,6 +105,12 @@ These are controlled synthetic tests with stated limitations. Individual experim
 - **Improved in 2.3.0:** wider detection of concurrency errors and lost exceptions, and a shorter command-line check (median 32.5 s reduced to 2.6 s for eight changed files in an internal measurement).
 - **In validation:** extended protection against repeated database and API calls (N+1). An independent review on 24 December 2026 returned NO-GO, so it is not merged.
 - **Still open:** a post-release correction, full technical enforcement of owner review, and a new benchmark on unseen data.
+
+## What I learned and what comes next
+
+The release benchmark showed me why a larger number of automated tests does not automatically mean that a tool is ready or effective on unfamiliar code. I approved 2.3.0 under a documented exception because it improved on the version already in use, while keeping the two failed criteria visible.
+
+My next objective is to define a reproducible synthetic demonstration, evaluate previously unseen examples and compare the results against the existing criteria. I also want to demonstrate owner approval and negative tests without exposing the private implementation. These are planned evidence activities for Q1 2027, not completed controls.
 
 ## Confidentiality
 

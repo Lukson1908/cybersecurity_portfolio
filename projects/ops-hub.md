@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-OPS Hub (Our Practical Solutions) is an independent business automation project combining e-commerce, artificial intelligence, data management and secure software development.
+I created OPS Hub (Our Practical Solutions) as an independent business automation project combining e-commerce, artificial intelligence, data management and secure software development.
 
-The platform is designed to centralise business operations while prioritising security, reliability, data protection and operational efficiency.
+My goal is to centralise business operations while prioritising security, reliability, data protection and operational efficiency.
+
+**Public showcase created:** 15 December 2026 · **Latest documented production evidence:** 26 December 2026 · **Next architecture evidence checkpoint:** 15 February 2027 (target).
 
 [OPS Hub public showcase](https://github.com/Lukson1908/ops-hub-showcase) · [Guardian case study](code_guardian.md) · [Career and project roadmap](../ROADMAP.md)
 
@@ -37,7 +39,7 @@ The platform is designed to centralise business operations while prioritising se
 
 ## My Role — Founder, System Designer & Project Owner
 
-OPS Hub originated from my own business vision, ideas and system concepts.
+I started OPS Hub from my own business vision, ideas and system concepts.
 
 I am responsible for defining the platform's architecture, business logic, security requirements, automation strategies and development direction.
 
@@ -151,6 +153,12 @@ The underlying source, deployment identifiers, raw telemetry, private review rec
 - **Completed:** an AI-assisted requirements-traceability audit of 140 open or unmerged pull requests (24 December). No pull request was lost in full; individual gaps and priority items were recorded for follow-up.
 - **In validation:** extended protection against repeated database and API calls.
 - **Planned:** a backup-restore exercise, and a notification to the owner for every action and expense made by AI automation.
+
+## What I learned and what comes next
+
+I learned that I need to treat successful CI, deployment and production verification as separate stages. I also need to check whether performance improvements retain the existing security and policy behaviour rather than assuming that faster execution means a better result.
+
+My next portfolio targets are sanitised architecture documentation by 15 February 2027, a synthetic API-integrity example, and further performance evidence with more representative samples. I want to document backup and recovery validation separately; I do not claim that a full production restore has been completed.
 
 ## Confidentiality
 

@@ -1,6 +1,6 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
-*Last updated: 27 December 2026*
+*Last updated: 29 December 2026 | Edinburgh, Scotland, UK*
 
 ## About Me
 
@@ -10,11 +10,20 @@ Alongside my studies, I develop practical technology projects, focusing on secur
 
 My goal is to secure my first professional cybersecurity role in the UK, ideally as a trainee Cyber Essentials Assessor under mentorship, or in junior cybersecurity, application security, DevSecOps or security automation. I am interested in opportunities in Edinburgh, across Scotland and remotely within the UK.
 
+## Portfolio at a glance
+
+| Project / area | Current position | Evidence / next step |
+| --- | --- | --- |
+| Guardian | 2.3.0 released with a documented exception, 23 Dec 2026 | [Case study](projects/code_guardian.md) · [Benchmark limitations](projects/guardian-benchmarks.md) |
+| OPS Hub | Operational platform; selected production evidence recorded 26 Dec 2026 | [Case study](projects/ops-hub.md) |
+| Lernest | Ongoing development; public showcase created 15 Dec 2026 | [Case study](projects/learnest.md) |
+| Career development | Studying at Edinburgh College; seeking my first supervised cybersecurity role | [Education and roadmap](ROADMAP.md#1-career-and-education) |
+
 ## Projects
 
 ### Guardian — AI Code Protection
 
-An ongoing project focused on protecting software development environments against security vulnerabilities, coding errors and regressions introduced by AI coding agents.
+I started Guardian because I wanted a safer way to develop software with AI coding agents. I focus on detecting security issues, coding errors and regressions before changes reach production.
 
 **Current release: Guardian 2.3.0**, in use in the OPS Hub development workflow since 23 December 2026. It was released under a documented owner exception, because two of its acceptance criteria were not met.
 
@@ -32,7 +41,7 @@ Key areas:
 
 ### OPS Hub — Business Automation Platform
 
-An e-commerce management and automation platform integrating AI agents, external services and business operations.
+I designed OPS Hub to manage and automate my e-commerce business while integrating external services and AI agents. My focus is safe data handling, reliable automation and accountable development.
 
 [Explore the OPS Hub case study](projects/ops-hub.md) · [Delivery workflow diagram](projects/ops-hub.md#delivery-workflow) · [Public showcase](https://github.com/Lukson1908/ops-hub-showcase)
 
@@ -48,9 +57,9 @@ Key areas:
 
 ### Lernest — AI Learning Application
 
-An ongoing iOS educational application project combining artificial intelligence, personalised learning materials and educational integrations, including Moodle.
+I designed Lernest as an iPhone learning application to explore personalised study support, AI tutoring and educational integrations, including Moodle. These are development objectives; I am not claiming a released application.
 
-[Explore the Lernest public showcase](https://github.com/Lukson1908/Learnest)
+[Read my Lernest case study](projects/learnest.md) · [Public showcase](https://github.com/Lukson1908/Learnest)
 
 ## Verified Engineering Evidence
 
@@ -116,7 +125,8 @@ I commissioned and directed this work as the project owner, maintaining responsi
 - Network security
 - Python programming
 - Linux fundamentals
-- Git and GitHub
+- Windows and Linux systems fundamentals
+- Git, GitHub and GitHub Actions
 - Secure software development
 - Automated testing
 - Vulnerability detection
@@ -127,13 +137,17 @@ I commissioned and directed this work as the project owner, maintaining responsi
 
 **Edinburgh College**
 
-NPA Cybersecurity — SCQF Level 6 (in progress; 2026–27 academic year)
+Cyber Security, Networking and Forensics — NPA Cybersecurity, SCQF Level 6 (in progress; 2026–27 academic year).
+
+My studies include Networking Essentials, Computer Systems Architecture, Maths for Software Development, Data Security and Linux. I am continuing to build hands-on evidence alongside my college assessments.
 
 ## Certifications and Achievements
 
 - **Python Essentials 1 — Cisco Networking Academy** | Completed 10 December 2026 | [Verify Credential on Credly](https://www.credly.com/badges/386b2bf0-d54e-44b8-9e30-7fd7a1d94005/public_url)
 - **Networking Essentials — Edinburgh College** | College assessment passed (December 2026).
-- **Linux Fundamentals — Edinburgh College** | College assessment successfully passed.
+- **Linux Fundamentals — Edinburgh College** | College assessment successfully passed (December 2026).
+
+I distinguish college assessment passes from separately awarded Cisco or Linux badges. I do not list an additional badge as completed until I have the credential.
 
 ## Career and Project Roadmap
 
@@ -161,7 +175,7 @@ These are development objectives, not completed qualifications.
 
 ## Portfolio Purpose
 
-This repository documents my practical experience, technical achievements and continuous professional development in cybersecurity.
+I use this repository to document my practical projects, what I have learned, the evidence I can share and the areas where I still need to improve. I welcome feedback and mentorship. [Project index and review checkpoints](ROADMAP.md#project-directory-and-checkpoints).
 
 ## Contact
 

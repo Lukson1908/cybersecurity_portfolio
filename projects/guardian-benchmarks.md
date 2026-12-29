@@ -1,6 +1,6 @@
 # Guardian — Experimental Benchmark Series
 
-This page records individual controlled experiments in the development of Guardian, an AI-assisted code governance and software assurance project. Results are specific to each test, not a general security effectiveness rating or proof of production readiness.
+I use this page to record individual controlled experiments in the development of Guardian, an AI-assisted code governance and software assurance project. Results are specific to each test, not a general security effectiveness rating or proof of production readiness.
 
 ## Experiment 01 — Comparative code-review benchmark
 
@@ -41,7 +41,7 @@ This was a small synthetic, internally evaluated experiment. The evaluator knew 
 
 The dated private engineering report and associated GitHub records document the tested revision, methodology, results and repeatability procedure. The evaluator reports retaining raw outputs and integrity manifests privately. The public summary has been cross-checked against the dated report, but the raw archive has not been independently verified for this publication and is not publicly available. It is not an external audit or certification.
 
-**Lukasz Aleksandrowicz:** original project concept, architecture, requirements, development direction and approval responsibilities. Implementation and experimental execution were AI-assisted; Guardian supplied the additional diagnostics.
+I am responsible for the original project concept, architecture, requirements, development direction and approval decisions. Implementation and experimental execution were AI-assisted; Guardian supplied the additional diagnostics.
 
 ## 21 December 2026 — Candidate follow-up status
 
@@ -74,7 +74,7 @@ Version 2.3.0 did not identify 36 of the 60 defects. An earlier attempt on a dif
 
 ### Why it was released
 
-Version 2.3.0 identified more defects than the version already in use, blocked fewer correct examples and lost no earlier detection. The exception did not change the test result or the criteria for later versions. After the test, further corrections were made and reviewed; results on the same set after those corrections are regression checks, not a new blind test.
+I approved version 2.3.0 because it identified more defects than the version already in use, blocked fewer correct examples and lost no earlier detection. My exception did not change the test result or the criteria for later versions. After the test, further corrections were made and reviewed; results on the same set after those corrections are regression checks, not a new blind test.
 
 The release followed 9,050 passing automated tests (62 skipped, none failed), an AI-assisted review by a different AI system from the one that wrote the code, and my approval.
 
@@ -82,7 +82,9 @@ The release followed 9,050 passing automated tests (62 skipped, none failed), an
 
 The test is small, synthetic and internal. Some defect types are represented by only 12 pairs. It must not be combined with Experiment 01 or the 21 December candidate figures, which used different sets and scoring. The review was not an external professional audit. The figures were checked against the private engineering report; the raw archive is not public.
 
-### Next experiment — planned
+### Next experiment — planned for Q1 2027
+
+I plan to evaluate further changes against a new test set. The January case-study review is a checkpoint, not a promised release date.
 
 - Evaluate a further, previously unseen synthetic test corpus with a broader range of defects and clean controls.
 - Define scoring and acceptance criteria before running the experiment.
