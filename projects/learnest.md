@@ -16,7 +16,7 @@ These are the planned functional directions; I do not claim that every feature i
 
 ## My role
 
-I own the concept, requirements, development direction and approval decisions. I use AI-assisted tools for implementation and technical learning. I am building my understanding of responsible AI, data protection and appropriate access control through this project.
+I originated the project concept and define its architecture, requirements, security expectations and development direction. I supervise the entire development process and make all project decisions. I use AI agents to write code and execute tests, including associated technical verification. I review the results and retain final authority over acceptance and release. I am building my understanding of responsible AI, data protection and appropriate access control through this project.
 
 ## Security and privacy objectives
 

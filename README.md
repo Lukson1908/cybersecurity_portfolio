@@ -1,14 +1,20 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
-*Last updated: 29 December 2026 | Edinburgh, Scotland, UK*
+*Last updated: 30 December 2026 | Edinburgh, Scotland, UK*
 
 ## About Me
 
 I am a cybersecurity student at Edinburgh College with a strong interest in application security, secure software development, automation and artificial intelligence.
 
-Alongside my studies, I develop practical technology projects, focusing on security, data protection, software reliability and the responsible use of AI.
+Alongside my studies, I originate, design and direct practical technology projects, focusing on security, data protection, software reliability and the responsible use of AI.
 
 My goal is to secure my first professional cybersecurity role in the UK, ideally as a trainee Cyber Essentials Assessor under mentorship, or in junior cybersecurity, application security, DevSecOps or security automation. I am interested in opportunities in Edinburgh, across Scotland and remotely within the UK.
+
+## My role across all projects — human-led, AI-assisted development
+
+I am the originator, system designer and project owner of my own projects. I define their concepts, objectives, architecture, requirements, security standards and acceptance criteria, supervise the development process and make all project decisions. I use AI agents as technical execution tools to write code and run tests, including the associated technical verification and reporting. I review the results and retain final authority over changes, acceptance and deployment. I do not claim to have personally written AI-generated code or to have performed tests executed by AI.
+
+This distinction applies to Guardian, OPS Hub, Lernest and my custom Sequential Thinking 2 extension. Existing upstream libraries and standards are acknowledged; I do not claim to have invented them.
 
 ## Portfolio at a glance
 
@@ -16,6 +22,7 @@ My goal is to secure my first professional cybersecurity role in the UK, ideally
 | --- | --- | --- |
 | Guardian | 2.3.0 released with a documented exception, 23 Dec 2026 | [Case study](projects/code_guardian.md) · [Benchmark limitations](projects/guardian-benchmarks.md) |
 | OPS Hub | Operational platform; selected production evidence recorded 26 Dec 2026 | [Case study](projects/ops-hub.md) |
+| Sequential Thinking 2 | Custom MCP integration and governance extension; latest separate AI-assisted review, 29 Dec 2026: NO-GO for the 2.0 candidate | [Case study](projects/sequential-thinking-2.md) · [Roadmap](ROADMAP.md#7-sequential-thinking-2--custom-mcp-integration) |
 | Lernest | Ongoing development; public showcase created 15 Dec 2026 | [Case study](projects/learnest.md) |
 | Career development | Studying at Edinburgh College; seeking my first supervised cybersecurity role | [Education and roadmap](ROADMAP.md#1-career-and-education) |
 
@@ -54,6 +61,21 @@ Key areas:
 - Error monitoring
 - Secure system integrations
 - AI agent management
+
+### Sequential Thinking 2 — Custom MCP Integration & AI Workflow Governance
+
+I initiated and directed my own extension of the existing Sequential Thinking MCP tool within OPS Hub. I set the requirements for structured planning, evidence traceability, risk controls, bounded resource use and human approval. AI agents implement the code and execute tests under my supervision; the agents have no decision or release authority.
+
+**Status:** In development / validation. The latest recorded review on 29 December 2026 returned FAIL / NO-GO for the 2.0 candidate despite passing targeted and regression tests. This is not a released or production-verified upgrade.
+
+[Explore the Sequential Thinking 2 case study](projects/sequential-thinking-2.md) · [Roadmap](ROADMAP.md#7-sequential-thinking-2--custom-mcp-integration)
+
+Key areas:
+
+- Model Context Protocol (MCP) server and connector integration
+- Secure API integration and authentication design
+- Structured AI agent workflows and requirements traceability
+- Evidence integrity, regression prevention and human-controlled acceptance
 
 ### Lernest — AI Learning Application
 
@@ -101,11 +123,11 @@ A targeted optimisation in OPS Hub reduced redundant processing and was designed
 
 A separate follow-up change strengthened automated regression coverage, including 13 of 13 selected mutations detected during the scoped review and 1,107 targeted tests passed with one skipped. The follow-up added tests and evidence documentation rather than implementing the application optimisation itself.
 
-I commissioned and directed this work as the project owner, maintaining responsibility for requirements, security expectations and approval decisions. AI-assisted coding and review produced the technical implementation, tests and measurements. The underlying evidence is private and is not an external audit. These results do not demonstrate platform-wide performance or security, user-perceived page-load improvement, a reliable p95, or production equivalence of all policy decisions.
+I commissioned, directed and supervised this work as the project owner. I defined the requirements and security expectations and retained all approval decisions. AI agents wrote the code, executed tests and produced the associated technical verification and measurement reports. The underlying evidence is private and is not an external audit. These results do not demonstrate platform-wide performance or security, user-perceived page-load improvement, a reliable p95, or production equivalence of all policy decisions.
 
 [Read the OPS Hub case study and measurement limitations](projects/ops-hub.md#production-performance-and-policy-integrity-case-study)
 
-**Evidence transparency:** The underlying reports and deployment records are retained privately. These public summaries were cross-checked against those records but are not independently reproducible public test artefacts or third-party certifications. AI-assisted reviews are separate from the implementation work where documented; they are not external professional audits. My role is original concept and architecture, defining requirements, directing development, reviewing evidence and controlling approvals; code implementation and technical verification are AI-assisted.
+**Evidence transparency:** The underlying reports and deployment records are retained privately. These public summaries were cross-checked against those records but are not independently reproducible public test artefacts or third-party certifications. AI-assisted reviews are separate from the implementation work where documented; they are not external professional audits. I originate and direct my projects, set requirements and acceptance criteria, supervise AI execution and make all project decisions. AI agents write the code and run tests, including associated verification and reporting; they do not approve their own work or make project decisions.
 
 [Public OPS Hub store](https://opshubshop.co.uk) · [Guardian showcase](https://github.com/Lukson1908/guardian-showcase) · [Security activity and progress log](ROADMAP.md#6-security-activity-and-progress-log)
 
@@ -133,6 +155,15 @@ I commissioned and directed this work as the project owner, maintaining responsi
 - CI/CD security
 - AI-assisted development
 
+### Applied project-design and governance experience
+
+- MCP server / connector integration design and supervision
+- Secure API integration and authentication requirements
+- AI agent workflow governance and evidence traceability
+- Test strategy, acceptance criteria and AI-executed verification oversight
+
+These describe my project design and oversight experience, not a claim of independently authored MCP server code or a professional certification.
+
 ## Education
 
 **Edinburgh College**
@@ -151,7 +182,7 @@ I distinguish college assessment passes from separately awarded Cisco or Linux b
 
 ## Career and Project Roadmap
 
-[View the cybersecurity career and project roadmap](ROADMAP.md) — current milestones, status definitions and planned portfolio evidence across education, Guardian, OPS Hub and Learnest.
+[View the cybersecurity career and project roadmap](ROADMAP.md) — current milestones, status definitions and planned portfolio evidence across education, Guardian, OPS Hub, Sequential Thinking 2 and Learnest.
 
 ## Current Learning Roadmap
 

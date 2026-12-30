@@ -43,14 +43,14 @@ I started OPS Hub from my own business vision, ideas and system concepts.
 
 I am responsible for defining the platform's architecture, business logic, security requirements, automation strategies and development direction.
 
-I use AI-assisted development tools primarily for code implementation and technical assistance, while retaining responsibility for system design, strategic decisions, requirements and final approvals.
+I originate the project ideas, define the architecture, requirements and acceptance criteria, supervise the entire development process and make all project decisions. I use AI agents to write the code and execute tests, including associated technical verification and reporting. I review the results and retain final authority over changes, acceptance and deployment.
 
 My responsibilities include:
 
 - Designing the platform's architecture and operational workflows.
 - Defining security and data protection requirements.
 - Developing business automation concepts.
-- Coordinating AI-assisted software development.
+- Directing and supervising AI-executed code implementation and testing.
 - Establishing engineering and security standards.
 - Reviewing technical evidence and testing results.
 - Overseeing deployment and operational decisions.
@@ -59,7 +59,7 @@ My responsibilities include:
 
 The project follows a security-focused development approach incorporating preventive controls, automated verification, human approval mechanisms and regression prevention.
 
-Guardian, my independent AI code protection framework, is being developed within this environment to strengthen software security and engineering quality.
+Guardian, my independent AI code protection framework, is being developed within this environment to strengthen software security and engineering quality. I also initiated [Sequential Thinking 2](sequential-thinking-2.md), a custom MCP integration and workflow-governance extension, to strengthen planning, evidence traceability and owner-controlled acceptance.
 
 ## Delivery Workflow
 
@@ -129,7 +129,7 @@ Mutation results describe that selected regression test and those selected fault
 
 I am the project founder, system designer and owner. For this milestone I commissioned the work, defined the requirement that performance changes must preserve existing controls, and retained responsibility for review requirements and release decisions.
 
-AI-assisted development tools were used to implement the optimisation, prepare regression tests, analyse telemetry, and document the evidence. A separate AI-assisted review challenged the evidence and required a documentation correction. Both implementation and review used the same AI model family, so correlated omissions remain possible. I do not claim personal authorship of the implementation or an independent external professional audit.
+Under my direction, AI agents implemented the optimisation, prepared and executed regression tests, and produced the related telemetry analysis and evidence documentation. A separate AI-assisted review challenged the evidence and required a documentation correction. Both implementation and review used the same AI model family, so correlated omissions remain possible. I do not claim personal authorship of the implementation or an independent external professional audit.
 
 ### Limitations and remaining work
 

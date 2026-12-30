@@ -41,7 +41,7 @@ This was a small synthetic, internally evaluated experiment. The evaluator knew 
 
 The dated private engineering report and associated GitHub records document the tested revision, methodology, results and repeatability procedure. The evaluator reports retaining raw outputs and integrity manifests privately. The public summary has been cross-checked against the dated report, but the raw archive has not been independently verified for this publication and is not publicly available. It is not an external audit or certification.
 
-I am responsible for the original project concept, architecture, requirements, development direction and approval decisions. Implementation and experimental execution were AI-assisted; Guardian supplied the additional diagnostics.
+I originated Guardian, defined its architecture, requirements and experimental acceptance criteria, supervise all development and make all project decisions. AI agents write code and execute tests, including the experimental evaluations and reporting under my direction; Guardian supplied the additional diagnostics. I review the evidence and retain final acceptance authority. I do not claim personal authorship of the AI-generated code or personal execution of the AI-run experiments.
 
 ## 21 December 2026 — Candidate follow-up status
 

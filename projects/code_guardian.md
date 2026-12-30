@@ -68,7 +68,7 @@ I developed the original concept, requirements and security approach for Guardia
 
 I am responsible for the project's overall strategy, system design, security requirements, protection mechanisms, engineering standards and development direction.
 
-I use AI-assisted development tools primarily for code implementation and technical assistance, while retaining ownership of the original concepts, design decisions, requirements and final approvals.
+I originate the project ideas, define the architecture, requirements and acceptance criteria, supervise the entire development process and make all project decisions. I use AI agents to write the code and execute tests, including the associated technical verification and reporting. I review their results and retain final authority over changes, acceptance and deployment.
 
 My responsibilities include:
 
@@ -76,7 +76,7 @@ My responsibilities include:
 - Designing system architecture and protection mechanisms.
 - Defining security and engineering standards.
 - Identifying risks and developing preventive strategies.
-- Directing and coordinating AI-assisted implementation.
+- Directing and supervising AI-executed code implementation and testing.
 - Reviewing technical evidence and validation results.
 - Overseeing quality assurance and production readiness.
 

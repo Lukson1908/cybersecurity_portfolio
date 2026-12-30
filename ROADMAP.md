@@ -1,16 +1,17 @@
 # Cybersecurity Career & Project Roadmap
 
-**Updated: 29 December 2026 | Owner: Lukasz Aleksandrowicz**
+**Updated: 30 December 2026 | Owner: Lukasz Aleksandrowicz**
 
-This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. My original concepts, architecture, requirements, project direction and approval responsibilities are distinct from AI-assisted code implementation.
+This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. I am the originator, system designer and project owner of my own projects. I define their concepts, objectives, architecture, requirements, security standards and acceptance criteria, supervise the development process and make all project decisions. I use AI agents as technical execution tools to write code and run tests, including the associated technical verification and reporting. I review the results and retain final authority over changes, acceptance and deployment. I do not claim to have personally written AI-generated code or to have performed tests executed by AI.
 
 ## Project directory and checkpoints
 
 | Project | Public showcase created (UTC) | Latest documented milestone | Next portfolio checkpoint |
 | --- | --- | --- | --- |
-| Cybersecurity Portfolio | 15 Dec 2026 | Documentation refreshed 29 Dec 2026 | Ongoing; review after each verified milestone |
+| Cybersecurity Portfolio | 15 Dec 2026 | Documentation refreshed 30 Dec 2026 | Ongoing; review after each verified milestone |
 | Guardian | 15 Dec 2026 | Version 2.3.0 released with an exception, 23 Dec 2026 | 15 Jan 2027: review the existing case study and plan the next synthetic demonstration |
 | OPS Hub | 15 Dec 2026 | Scoped performance evidence, 26 Dec 2026 | 15 Feb 2027: sanitised architecture documentation |
+| Sequential Thinking 2 | No separate public showcase; case study in this portfolio | Latest separate AI-assisted acceptance review: FAIL / NO-GO, 29 Dec 2026 | Next checkpoint: corrective work and repeat acceptance review; not scheduled |
 | Lernest | 15 Dec 2026 | Portfolio case study added 29 Dec 2026 | 28 Feb 2027: data-flow and technical evidence review |
 
 Showcase creation dates refer to GitHub repositories, not the original start of development. I use the dates above as portfolio checkpoints, not promises that a security control or product will be ready. Earlier agreed targets remain visible below. Broad Q1 checkpoints group evidence work; they are proposed planning windows rather than newly confirmed engineering deadlines. Dates marked not scheduled remain open until I can establish a sensible target. Historical statuses retain their original evidence dates; this documentation refresh does not constitute a new technical review.
@@ -92,7 +93,7 @@ Individual merged changes do not establish that the whole platform or security f
 
 ## 5. Portfolio evidence and review
 
-I will use the following checkpoints to make my progress easy to follow. The engineering workstreams in sections 2–4 are open until their stated evidence is available; I will not mark them complete merely because a calendar date has passed.
+I will use the following checkpoints to make my progress easy to follow. The engineering workstreams in sections 2–4 and 7 are open until their stated evidence is available; I will not mark them complete merely because a calendar date has passed.
 
 - [x] Publish a sanitised summary of historical engineering test results and confirmed production deployment records: [Verified Engineering Evidence](README.md#verified-engineering-evidence).
 
@@ -103,6 +104,8 @@ I will use the following checkpoints to make my progress easy to follow. The eng
 - [x] Publish high-level workflow diagrams for [Guardian](projects/code_guardian.md#security-workflow) and [OPS Hub](projects/ops-hub.md#delivery-workflow).
 - [ ] Publish a follow-up Guardian control demonstration or benchmark using a new synthetic corpus and documented negative tests.
 - [x] Publish the sanitised [OPS Hub production performance and policy-integrity case study](projects/ops-hub.md#production-performance-and-policy-integrity-case-study), including role attribution, sample sizes, measurement limitations and follow-up criteria.
+- [x] Publish the [Sequential Thinking 2 portfolio case study](projects/sequential-thinking-2.md) (30 December 2026), with its documented NO-GO and role attribution.
+- [ ] Validate Sequential Thinking 2 against its acceptance criteria and publish sanitised evidence after the next review.
 - [x] Add the [Lernest portfolio overview](projects/learnest.md) (29 December 2026); technical evidence remains planned.
 - [ ] Publish an OPS Hub API-integrity case study using synthetic data.
 - [ ] Publish a dependency-remediation case study with a sanitised before/after example.
@@ -148,7 +151,24 @@ A dated, sanitised record of security and engineering assurance activities. It r
 | 26 December 2026 | OPS Hub | Targeted server-side optimisation measured against earlier production telemetry. | Main list median function duration 5.789 s → 2.195 s (7/6 observations); mean CPU time 4.649 s → 1.050 s. Small samples; no reliable p95 or full browser-load claim. |
 | 26 December 2026 | OPS Hub | Follow-up regression test and evidence review; initial deployment-attribution discrepancy corrected. | 13/13 selected mutations detected; 1,107 targeted tests passed, 1 skipped; repeat scoped AI-assisted review passed and subsequent CI succeeded. Follow-up merged; the wider programme remains open. |
 | 29 December 2026 | Portfolio | Reviewed public repository documentation and project dates; added Lernest case study and clarified evidence checkpoints. | Portfolio documentation only; no new engineering acceptance or qualification claimed. |
+| 29 December 2026 | Sequential Thinking 2 | A separate AI-assisted reviewer tested the 2.0 candidate and evaluated its acceptance criteria. | 99/99 targeted and 3,772/3,772 regression tests passed in the recorded local runs, but the formal result remained FAIL / NO-GO. No deployment or activation is claimed. |
+| 30 December 2026 | Portfolio | Added Sequential Thinking 2 and clarified my ownership, supervision and AI's code and test execution role across all projects. | Documentation milestone only. |
 
-**Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. The project owner directs and approves work; AI-assisted implementation and review contributions are acknowledged separately.
+**Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. I originate, direct and supervise my projects and make all project decisions. AI agents write code and execute tests and associated technical verification; I retain final acceptance authority.
 
 The private engineering tracker remains the source of detailed OPS Hub and Guardian execution tasks. This roadmap is the single public career-level summary and should be updated rather than duplicated.
+
+## 7. Sequential Thinking 2 — Custom MCP Integration
+
+[Case study](projects/sequential-thinking-2.md)
+
+I initiated this extension of the existing Sequential Thinking MCP tool, defined its objectives, architecture, security requirements and acceptance criteria, and supervise all work. AI agents write the code and run tests under my direction; I make the project and release decisions.
+
+| Priority | Workstream | Status | Date / checkpoint | Next evidence / outcome |
+| --- | --- | --- | --- | --- |
+| P0 | Custom MCP integration and structured client-side planning | In development / validation | Extension commissioned 11 Dec 2026; no release date confirmed | Validate the planning contract, bounded execution and compatibility with intended clients |
+| P0 | Evidence integrity, requirements traceability and approval controls | FAIL / NO-GO for the reviewed 2.0 candidate | 29 Dec 2026 review; next acceptance not scheduled | Correct remaining findings, expand negative tests and repeat separate AI-assisted review |
+| P1 | Regression and resource-efficiency evaluation | Local evidence recorded; broader validation open | 29 Dec 2026 review | Evaluate comparable synthetic tasks, report test scope and measurement limitations |
+| P0 | Integration, release and production verification | Not approved for the reviewed candidate | Not scheduled | Verify required controls, obtain my explicit approval and confirm authorised runtime behaviour before calling the extension released |
+
+The existing MCP tool and the 2.0 extension are distinct. An earlier integration milestone merged on 19 December 2026; that does not establish production activation of the 2.0 candidate. The 29 December review remains a FAIL / NO-GO despite reported passing local test suites. No production readiness or quantified efficiency improvement is claimed. No new engineering deadline is implied by this portfolio update.
