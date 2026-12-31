@@ -97,6 +97,21 @@ Guardian represents my ability to transform original ideas into practical techni
 
 These are controlled synthetic tests with stated limitations. Individual experiments are not general effectiveness ratings.
 
+## Reported validation snapshot — 31 December 2026
+
+![Guardian executor-reported mutation testing and validation metrics](../assets/guardian-executor-report.webp)
+
+An executor report shared on 31 December 2026 records the following scoped results:
+
+| Reported check | Result |
+| --- | ---: |
+| Mutations detected | 1,608/1,608 |
+| Shards completed | 48/48 |
+| Non-mutated tests passed | 1,592/1,592 |
+| Smaller test suites passed | 4,336/4,336 |
+
+**Verification status:** executor-reported; independent archive verification pending. The revision shown in the supplied graphic exists in the private engineering repository, but the raw outputs, scope, scoring and completeness have not been independently verified for publication. These counts are separate reported measures and may overlap; they must not be summed as unique tests. Detection of the tested mutation catalogue is not evidence of universal bug detection, a new release, or production readiness. This snapshot does not supersede the earlier release benchmark or its failed acceptance criteria.
+
 ## Project Status
 
 **Updated: 24 December 2026.** Active development and use within a private software environment.

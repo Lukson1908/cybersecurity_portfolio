@@ -1,6 +1,6 @@
 # Cybersecurity Career & Project Roadmap
 
-**Updated: 30 December 2026 | Owner: Lukasz Aleksandrowicz**
+**Updated: 31 December 2026 | Owner: Lukasz Aleksandrowicz**
 
 This employer-facing roadmap connects my cybersecurity education, practical learning and independent projects. It is a public summary, not a copy of private engineering tickets. I am the originator, system designer and project owner of my own projects. I define their concepts, objectives, architecture, requirements, security standards and acceptance criteria, supervise the development process and make all project decisions. I use AI agents as technical execution tools to write code and run tests, including the associated technical verification and reporting. I review the results and retain final authority over changes, acceptance and deployment. I do not claim to have personally written AI-generated code or to have performed tests executed by AI.
 
@@ -102,6 +102,7 @@ I will use the following checkpoints to make my progress easy to follow. The eng
 - [x] Publish the sanitised results of [Guardian Experiment 01](projects/guardian-benchmarks.md#experiment-01--comparative-code-review-benchmark); CONDITIONAL GO, further validation required.
 - [x] Publish the sanitised results of the [Guardian 2.3.0 release test](projects/guardian-benchmarks.md#23-december-2026--guardian-230-release-test), including its failed criteria.
 - [x] Publish high-level workflow diagrams for [Guardian](projects/code_guardian.md#security-workflow) and [OPS Hub](projects/ops-hub.md#delivery-workflow).
+- [x] Publish the [Guardian executor-reported validation snapshot](projects/code_guardian.md#reported-validation-snapshot--31-december-2026) and [Sequential Thinking 2 pilot snapshot](projects/sequential-thinking-2.md#reported-pilot-snapshot--31-december-2026) (31 December 2026); independent verification and formal acceptance remain open.
 - [ ] Publish a follow-up Guardian control demonstration or benchmark using a new synthetic corpus and documented negative tests.
 - [x] Publish the sanitised [OPS Hub production performance and policy-integrity case study](projects/ops-hub.md#production-performance-and-policy-integrity-case-study), including role attribution, sample sizes, measurement limitations and follow-up criteria.
 - [x] Publish the [Sequential Thinking 2 portfolio case study](projects/sequential-thinking-2.md) (30 December 2026), with its documented NO-GO and role attribution.
@@ -153,6 +154,8 @@ A dated, sanitised record of security and engineering assurance activities. It r
 | 29 December 2026 | Portfolio | Reviewed public repository documentation and project dates; added Lernest case study and clarified evidence checkpoints. | Portfolio documentation only; no new engineering acceptance or qualification claimed. |
 | 29 December 2026 | Sequential Thinking 2 | A separate AI-assisted reviewer tested the 2.0 candidate and evaluated its acceptance criteria. | 99/99 targeted and 3,772/3,772 regression tests passed in the recorded local runs, but the formal result remained FAIL / NO-GO. No deployment or activation is claimed. |
 | 30 December 2026 | Portfolio | Added Sequential Thinking 2 and clarified my ownership, supervision and AI's code and test execution role across all projects. | Documentation milestone only. |
+| 31 December 2026 | Guardian | Published an executor-reported mutation and validation snapshot. | 1,608/1,608 tested mutations detected; independent archive verification pending. [Scope](projects/code_guardian.md#reported-validation-snapshot--31-december-2026). |
+| 31 December 2026 | Sequential Thinking 2 | Published an eight-pair efficiency pilot snapshot. | 60 → 43 logical reads; 17 → 0 repeated reads; 662 B → 504 B text trace size. Reported pilot, not production evidence or formal acceptance. [Scope](projects/sequential-thinking-2.md#reported-pilot-snapshot--31-december-2026). |
 
 **Reporting standard:** record the date of each confirmed milestone, the project, a general activity description and its evidence-based status. Where known, distinguish detection, response, correction, local verification, integration and production verification. Do not invent dates or imply an incident, breach or successful remediation where evidence does not establish one. Keep all sensitive findings, technical details and internal references in private records. I originate, direct and supervise my projects and make all project decisions. AI agents write code and execute tests and associated technical verification; I retain final acceptance authority.
 
@@ -171,4 +174,4 @@ I initiated this extension of the existing Sequential Thinking MCP tool, defined
 | P1 | Regression and resource-efficiency evaluation | Local evidence recorded; broader validation open | 29 Dec 2026 review | Evaluate comparable synthetic tasks, report test scope and measurement limitations |
 | P0 | Integration, release and production verification | Not approved for the reviewed candidate | Not scheduled | Verify required controls, obtain my explicit approval and confirm authorised runtime behaviour before calling the extension released |
 
-The existing MCP tool and the 2.0 extension are distinct. An earlier integration milestone merged on 19 December 2026; that does not establish production activation of the 2.0 candidate. The 29 December review remains a FAIL / NO-GO despite reported passing local test suites. No production readiness or quantified efficiency improvement is claimed. No new engineering deadline is implied by this portfolio update.
+The existing MCP tool and the 2.0 extension are distinct. An earlier integration milestone merged on 19 December 2026; that does not establish production activation of the 2.0 candidate. The 29 December review remains a FAIL / NO-GO despite reported passing local test suites. No production readiness or generalised efficiency improvement is claimed. The 31 December published pilot records scoped before/after measurements; independent verification and formal acceptance remain open. No new engineering deadline is implied by this portfolio update.

@@ -55,6 +55,20 @@ This is a high-level intended workflow, not a diagram of verified production enf
 
 The acceptance reviewer found remaining evidence-integrity and regression gaps not covered by the passing test suites. I retain the distinction between successful test execution and successful acceptance. The latest reviewed candidate is not approved for integration, deployment or activation. The test counts refer to specific historical local runs and do not establish complete coverage or production readiness.
 
+## Reported pilot snapshot — 31 December 2026
+
+![Sequential Thinking 2.0 pilot comparison](../assets/sequential-thinking-2-pilot.webp)
+
+The project-owner-supplied pilot summary, shared publicly on 31 December 2026, compares eight measurement pairs before and after introducing the structured workflow:
+
+| Metric | Before | After | Reported change |
+| --- | ---: | ---: | ---: |
+| Logical reads | 60 | 43 | −28.33% |
+| Repeated reads | 17 | 0 | −100% |
+| Text trace size | 662 B | 504 B | −23.87% |
+
+The validation snapshot reports **118/118 Vitest** and **23/23 Node** tests passing. These are pilot results from the supplied summary, not production measurements or independent acceptance evidence. The small sample does not establish a general efficiency gain, model-quality improvement, or cost saving. The raw measurements have not been independently verified for this publication. The 29 December NO-GO remains the latest documented formal acceptance outcome; this pilot does not override it.
+
 ## Next steps and limitations
 
 - Correct the outstanding integrity and regression findings and add targeted negative tests.

@@ -82,6 +82,10 @@ The release followed 9,050 passing automated tests (62 skipped, none failed), an
 
 The test is small, synthetic and internal. Some defect types are represented by only 12 pairs. It must not be combined with Experiment 01 or the 21 December candidate figures, which used different sets and scoring. The review was not an external professional audit. The figures were checked against the private engineering report; the raw archive is not public.
 
+## Reported validation snapshot — 31 December 2026
+
+A separate executor-reported mutation campaign and regression snapshot is documented in the [Guardian case study](code_guardian.md#reported-validation-snapshot--31-december-2026). It reports 1,608/1,608 tested mutations detected, with independent archive verification pending. It is not a new unseen-corpus experiment or a replacement for the 23 December acceptance result.
+
 ### Next experiment — planned for Q1 2027
 
 I plan to evaluate further changes against a new test set. The January case-study review is a checkpoint, not a promised release date.

@@ -1,6 +1,6 @@
 # Lukasz Aleksandrowicz | Cybersecurity Portfolio
 
-*Last updated: 30 December 2026 | Edinburgh, Scotland, UK*
+*Last updated: 31 December 2026 | Edinburgh, Scotland, UK*
 
 ## About Me
 
@@ -36,6 +36,10 @@ I started Guardian because I wanted a safer way to develop software with AI codi
 
 [Explore Guardian — Project Case Study](projects/code_guardian.md) · [Workflow diagram](projects/code_guardian.md#security-workflow) · [Experimental benchmark series](projects/guardian-benchmarks.md) · [Guardian public showcase](https://github.com/Lukson1908/guardian-showcase)
 
+![Guardian executor-reported mutation testing and validation metrics](assets/guardian-executor-report.webp)
+
+*Reported validation snapshot (shared 31 December 2026): 1,608/1,608 tested mutations detected; 48/48 shards completed; 1,592/1,592 non-mutated tests and 4,336/4,336 smaller-suite tests passed. Independent archive verification remains pending. This is not a universal detection or production-readiness claim. [Scope and limitations](projects/code_guardian.md#reported-validation-snapshot--31-december-2026).*
+
 Key areas:
 
 - Automated security and code quality checks
@@ -69,6 +73,10 @@ I initiated and directed my own extension of the existing Sequential Thinking MC
 **Status:** In development / validation. The latest recorded review on 29 December 2026 returned FAIL / NO-GO for the 2.0 candidate despite passing targeted and regression tests. This is not a released or production-verified upgrade.
 
 [Explore the Sequential Thinking 2 case study](projects/sequential-thinking-2.md) · [Roadmap](ROADMAP.md#7-sequential-thinking-2--custom-mcp-integration)
+
+![Sequential Thinking 2.0 pilot comparison: logical reads, repeated reads and text trace size](assets/sequential-thinking-2-pilot.webp)
+
+*Pilot snapshot (shared 31 December 2026): logical reads 60 → 43; repeated reads 17 → 0; text trace size 662 B → 504 B across eight measurement pairs. The supplied report also records 118/118 Vitest and 23/23 Node tests passing. These are pilot results, not production evidence or a reversal of the formal NO-GO. [Method and limitations](projects/sequential-thinking-2.md#reported-pilot-snapshot--31-december-2026).*
 
 Key areas:
 
